@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-11-27T23:58:45+00:00",
+  "started_at": "2026-11-28T22:27:03+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -81,9 +81,9 @@
     {
       "source": "國立臺灣美術館國際駐村",
       "status": "ok",
-      "candidates": 4,
+      "candidates": 5,
       "accepted": 0,
-      "rejected": 4,
+      "rejected": 5,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -104,19 +104,19 @@
       "source": "ARTouch 典藏",
       "status": "ok",
       "candidates": 10,
-      "accepted": 0,
-      "rejected": 10,
+      "accepted": 2,
+      "rejected": 8,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "非池中藝術網",
       "status": "ok",
-      "candidates": 1,
-      "accepted": 1,
-      "rejected": 0,
+      "candidates": 10,
+      "accepted": 2,
+      "rejected": 8,
       "fetch_errors": 0,
       "fallback_fetches": 2,
       "restricted_candidates": [],
@@ -158,13 +158,13 @@
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117682489656531213",
+          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
+          "url": "https://mastodon.world/@iviira9/117620220849080265",
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-          "url": "https://mastodon.world/@iviira9/117620220849080265",
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117682489656531213",
           "reason": "hostname could not be resolved"
         },
         {
@@ -265,9 +265,9 @@
     {
       "source": "全球攝影比賽即時情報",
       "status": "ok",
-      "candidates": 7,
-      "accepted": 3,
-      "rejected": 4,
+      "candidates": 8,
+      "accepted": 6,
+      "rejected": 2,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -386,9 +386,9 @@
     {
       "source": "窯座 YÁO Alternative Space",
       "status": "ok",
-      "candidates": 3,
+      "candidates": 2,
       "accepted": 0,
-      "rejected": 3,
+      "rejected": 2,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -492,6 +492,6 @@
       "error": ""
     }
   ],
-  "accepted": 8,
+  "accepted": 14,
   "errors": 3
 }
