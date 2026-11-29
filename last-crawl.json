@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-11-28T22:27:03+00:00",
+  "started_at": "2026-11-29T22:36:43+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -74,7 +74,7 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -104,19 +104,19 @@
       "source": "ARTouch 典藏",
       "status": "ok",
       "candidates": 10,
-      "accepted": 2,
-      "rejected": 8,
+      "accepted": 0,
+      "rejected": 10,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "非池中藝術網",
       "status": "ok",
-      "candidates": 10,
-      "accepted": 2,
-      "rejected": 8,
+      "candidates": 1,
+      "accepted": 1,
+      "rejected": 0,
       "fetch_errors": 0,
       "fallback_fetches": 2,
       "restricted_candidates": [],
@@ -125,8 +125,8 @@
     {
       "source": "Bluesky｜每日關鍵字搜尋",
       "status": "ok",
-      "candidates": 34,
-      "accepted": 2,
+      "candidates": 32,
+      "accepted": 0,
       "rejected": 32,
       "fetch_errors": 0,
       "fallback_fetches": 0,
@@ -168,13 +168,13 @@
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117682450099032026",
+          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
+          "url": "https://mastodon.world/@iviira9/117568572470381980",
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-          "url": "https://mastodon.world/@iviira9/117568572470381980",
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117682450099032026",
           "reason": "hostname could not be resolved"
         },
         {
@@ -266,8 +266,8 @@
       "source": "全球攝影比賽即時情報",
       "status": "ok",
       "candidates": 8,
-      "accepted": 6,
-      "rejected": 2,
+      "accepted": 5,
+      "rejected": 3,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -291,7 +291,7 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -386,9 +386,9 @@
     {
       "source": "窯座 YÁO Alternative Space",
       "status": "ok",
-      "candidates": 2,
+      "candidates": 3,
       "accepted": 0,
-      "rejected": 2,
+      "rejected": 3,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -492,6 +492,6 @@
       "error": ""
     }
   ],
-  "accepted": 14,
+  "accepted": 8,
   "errors": 3
 }
