@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-01T06:36:13+00:00",
+  "started_at": "2026-12-02T13:42:47+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -74,7 +74,7 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
@@ -125,9 +125,9 @@
     {
       "source": "Bluesky｜每日關鍵字搜尋",
       "status": "ok",
-      "candidates": 32,
+      "candidates": 31,
       "accepted": 1,
-      "rejected": 31,
+      "rejected": 30,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -142,6 +142,11 @@
       "fetch_errors": 10,
       "fallback_fetches": 0,
       "restricted_candidates": [
+        {
+          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
+          "url": "https://mastodon.world/@iviira9/117711300971008317",
+          "reason": "hostname could not be resolved"
+        },
         {
           "title": "# sea # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # Open",
           "url": "https://mastodon.world/@iviira9/117704256430890700",
@@ -175,11 +180,6 @@
         {
           "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
           "url": "https://mastodon.world/@iviira9/117563903085228015",
-          "reason": "hostname could not be resolved"
-        },
-        {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117682489656531213",
           "reason": "hostname could not be resolved"
         }
       ],
@@ -291,7 +291,7 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
