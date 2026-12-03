@@ -549,7 +549,7 @@
       "deadline_iso": "2027-01-12",
       "fingerprint": "第20屆索尼世界攝影大獎不限拍攝器材免費徵件中最高獎金25000美金:https://contest.beyondtime.com.tw/contest/23304e30bbfaf512",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-02T13:41:41+00:00",
+      "last_seen": "2026-12-03T17:58:06+00:00",
       "original_title": "第20屆索尼世界攝影大獎 不限拍攝器材免費徵件中～最高獎金25000美金",
       "categories": [
         "影像",
@@ -629,7 +629,7 @@
       "deadline_iso": "2027-02-25",
       "fingerprint": "作品公募arrivalgalleryブルックリンオープンコール:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n3m5tfffuk2c",
       "first_seen": "2026-12-02T13:41:27+00:00",
-      "last_seen": "2026-12-02T13:41:27+00:00",
+      "last_seen": "2026-12-03T17:57:46+00:00",
       "original_title": "【作品公募】Arrival Gallery ブルックリン・オープンコール",
       "categories": [
         "影像"
@@ -812,7 +812,7 @@
       "deadline_iso": "2027-04-30",
       "fingerprint": "萬家香第三十二屆童言童畫繪畫暨攝影作品徵選比賽:https://contest.beyondtime.com.tw/contest/f72aa9a7c03f6d0d",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-02T13:41:41+00:00",
+      "last_seen": "2026-12-03T17:58:06+00:00",
       "original_title": "萬家香第三十二屆童言童畫 繪畫暨攝影作品徵選比賽 剩 174 天 請見官網",
       "categories": [
         "影像",
@@ -1172,12 +1172,12 @@
       "source": "非池中藝術網",
       "category": "展覽徵件",
       "region": "臺灣",
-      "notes": "截止日期：2027-12-31 394 days left [](https://artemperor.tw/resources/953) ### [徵件補助](https://artemperor.tw/resources/953)## [天成文旅 華山町：【【日夜流動的藝術場域 天成文旅-華山町藝術展覽徵件計畫】】](https://artemperor.tw/",
+      "notes": "截止日期：2027-12-31 392 days left [](https://artemperor.tw/resources/953) ### [徵件補助](https://artemperor.tw/resources/953)## [天成文旅 華山町：【【日夜流動的藝術場域 天成文旅-華山町藝術展覽徵件計畫】】](https://artemperor.tw/",
       "opening_iso": "",
       "deadline_iso": "2027-12-31",
       "fingerprint": "非池中藝術網:https://artemperor.tw/resources",
       "first_seen": "2026-08-09T16:35:31+00:00",
-      "last_seen": "2026-12-02T13:41:41+00:00",
+      "last_seen": "2026-12-03T17:57:55+00:00",
       "original_title": "非池中藝術網 – 全台各類藝文補助徵件，最完整比賽徵選資訊",
       "categories": [
         "展覽徵件",
@@ -1827,10 +1827,10 @@
   "stats": {
     "total": 23,
     "with_deadline": 18,
-    "last_updated": "2026-12-02T13:41:41+00:00"
+    "last_updated": "2026-12-03T17:58:06+00:00"
   },
   "crawl_report": {
-    "started_at": "2026-12-02T13:42:47+00:00",
+    "started_at": "2026-12-03T17:59:31+00:00",
     "sources": [
       {
         "source": "文化部藝術進駐網中文版",
@@ -1905,7 +1905,7 @@
         "accepted": 0,
         "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 0,
+        "fallback_fetches": 1,
         "restricted_candidates": [],
         "error": ""
       },
@@ -1956,9 +1956,9 @@
       {
         "source": "Bluesky｜每日關鍵字搜尋",
         "status": "ok",
-        "candidates": 31,
+        "candidates": 30,
         "accepted": 1,
-        "rejected": 30,
+        "rejected": 29,
         "fetch_errors": 0,
         "fallback_fetches": 0,
         "restricted_candidates": [],
@@ -1968,14 +1968,19 @@
         "source": "Mastodon｜每日 hashtag 搜尋",
         "status": "ok",
         "candidates": 29,
-        "accepted": 1,
-        "rejected": 28,
-        "fetch_errors": 10,
+        "accepted": 0,
+        "rejected": 29,
+        "fetch_errors": 11,
         "fallback_fetches": 0,
         "restricted_candidates": [
           {
             "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
             "url": "https://mastodon.world/@iviira9/117711300971008317",
+            "reason": "hostname could not be resolved"
+          },
+          {
+            "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+            "url": "https://mastodon.world/@iviira9/117721736429351951",
             "reason": "hostname could not be resolved"
           },
           {
@@ -2006,11 +2011,6 @@
           {
             "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
             "url": "https://mastodon.world/@iviira9/117568572470381980",
-            "reason": "hostname could not be resolved"
-          },
-          {
-            "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-            "url": "https://mastodon.world/@iviira9/117563903085228015",
             "reason": "hostname could not be resolved"
           }
         ],
@@ -2122,7 +2122,7 @@
         "accepted": 0,
         "rejected": 1,
         "fetch_errors": 0,
-        "fallback_fetches": 0,
+        "fallback_fetches": 1,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2323,7 +2323,7 @@
         "error": ""
       }
     ],
-    "accepted": 7,
+    "accepted": 6,
     "errors": 3
   }
 }
