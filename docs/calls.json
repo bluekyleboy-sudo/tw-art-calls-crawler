@@ -1,140 +1,6 @@
 {
   "opportunities": [
     {
-      "id": 162,
-      "title": "Open Call Edition 16｜Amsterdam Light Festival",
-      "url": "https://www.instagram.com/amsterdamlightfestival/p/DdRMZ23DajR/",
-      "application_url": "https://amsterdamlightfestival.com/en/open-call",
-      "source": "Codex｜瀏覽器查證｜Amsterdam Light Festival Instagram",
-      "category": "展覽徵件",
-      "region": "全球",
-      "notes": "原始 Amsterdam Light Festival 官方 Instagram @amsterdamlightfestival 貼文（2026/09/14）公告，貼文明載 Edition 16 Open Call 現正開放、年度 Open Call 歡迎全球創作者，並以官方 bio 的 linktr.ee/amsterdamlightfestival 導向主辦方網站。官方 Open Call 頁 https://amsterdamlightfestival.com/en/open-call 確認 Edition 16（2027–2028）接受全球創作者提出燈光藝術作品概念（新作或既有作品），正式流程為下載 Artist Briefing、依 briefing 的 submission template 完成資料，再透過其中的 submission portal 提交；截止 2026/12/07 23:59 CET。另有只限荷蘭境內且首次接觸燈光藝術創作者的 Open Call X Amarte，已與全球年度 Open Call 分開標示，本筆收錄前者。",
-      "opening_iso": "2026-09-14",
-      "deadline_iso": "2026-12-07",
-      "fingerprint": "opencalledition16amsterdamlightfestival:https://www.instagram.com/amsterdamlightfestival/p/ddrmz23dajr",
-      "first_seen": "2026-12-04T23:05:29+00:00",
-      "last_seen": "2026-12-04T23:05:29+00:00",
-      "original_title": "Open Call Edition 16｜Amsterdam Light Festival",
-      "categories": [
-        "展覽徵件"
-      ],
-      "opening_inferred": false,
-      "display_opening_iso": "2026-09-14",
-      "country": "荷蘭",
-      "suggested_grants": [
-        {
-          "title": "國家文化藝術基金會｜常態補助",
-          "url": "https://www.ncafroc.org.tw/founding.aspx",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜國際文化交流補助",
-          "url": "https://law.moc.gov.tw/LawContent.aspx?id=FL047451",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜扶植青年藝術發展補助",
-          "url": "https://grants.moc.gov.tw/",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 116,
-      "title": "Open call: Amsterdam Light Festival Deadline 7.12.2026 Note: there's a separate Amarte open call",
-      "url": "https://pixelfed.art/p/mkivinen/1005357921870063592",
-      "application_url": "https://amsterdamlightfestival.com/en/open-call",
-      "source": "Mastodon｜Mia Kivinen (@mkivinen@pixelfed.art)",
-      "category": "當代藝術",
-      "region": "歐美",
-      "notes": "deadline for submissions is 7 December 2026, 23:59h (CET) 5. More information about the",
-      "opening_iso": "",
-      "deadline_iso": "2026-12-07",
-      "fingerprint": "opencallamsterdamlightfestivaldeadline7122026notetheresaseparateamarteopencall:https://pixelfed.art/p/mkivinen/1005357921870063592",
-      "first_seen": "2026-09-15T19:36:02+00:00",
-      "last_seen": "2026-09-28T21:43:19+00:00",
-      "original_title": "Open call: Amsterdam Light Festival Deadline 7.12.2026 Note: there's a separate Amarte open call",
-      "categories": [
-        "當代藝術"
-      ],
-      "opening_inferred": true,
-      "display_opening_iso": "",
-      "country": "歐美",
-      "suggested_grants": [
-        {
-          "title": "國家文化藝術基金會｜常態補助",
-          "url": "https://www.ncafroc.org.tw/founding.aspx",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜國際文化交流補助",
-          "url": "https://law.moc.gov.tw/LawContent.aspx?id=FL047451",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜科技藝術創作發展補助",
-          "url": "https://law.moc.gov.tw/LawContent.aspx?id=GL001286",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        },
-        {
-          "title": "文化部｜扶植青年藝術發展補助",
-          "url": "https://grants.moc.gov.tw/",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村"
-          ]
-        },
-        {
-          "title": "臺灣美術基金會／藝術銀行",
-          "url": "https://www.tfaf.org.tw/",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        },
-        {
-          "title": "王源林文化藝術基金會",
-          "url": "https://wylf.org.tw/",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        }
-      ]
-    },
-    {
       "id": 163,
       "title": "2027 ARTSinTANK 國際創意駐村計畫－Korean Inspirations",
       "url": "https://artres.moc.gov.tw/zh/calls/content/ff808181a0470bff01a0b318f1790063",
@@ -199,7 +65,7 @@
       "deadline_iso": "2026-12-13",
       "fingerprint": "全球攝影比賽即時情報:https://alloragallery.com/open-call-roads-bridges",
       "first_seen": "2026-12-05T22:39:11+00:00",
-      "last_seen": "2026-12-06T22:42:46+00:00",
+      "last_seen": "2026-12-08T04:53:19+00:00",
       "original_title": "全球攝影比賽即時情報",
       "categories": [
         "影像",
@@ -709,7 +575,7 @@
       "deadline_iso": "2026-12-31",
       "fingerprint": "作品公募締切12月31日arrivalgalleryロンドンショーケース:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n3widjb7x22t",
       "first_seen": "2026-12-05T22:38:56+00:00",
-      "last_seen": "2026-12-06T22:42:31+00:00",
+      "last_seen": "2026-12-08T04:53:05+00:00",
       "original_title": "【作品公募・締切12月31日】Arrival Gallery ロンドン・ショーケース",
       "categories": [
         "影像"
@@ -948,7 +814,7 @@
       "deadline_iso": "2027-01-12",
       "fingerprint": "第20屆索尼世界攝影大獎不限拍攝器材免費徵件中最高獎金25000美金:https://contest.beyondtime.com.tw/contest/23304e30bbfaf512",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-06T22:42:46+00:00",
+      "last_seen": "2026-12-08T04:53:19+00:00",
       "original_title": "第20屆索尼世界攝影大獎 不限拍攝器材免費徵件中～最高獎金25000美金",
       "categories": [
         "影像",
@@ -1028,7 +894,7 @@
       "deadline_iso": "2027-01-31",
       "fingerprint": "2027彩虹之境光影故事攝影徵件:https://contest.beyondtime.com.tw/contest/75fdf3f5264b5a3f",
       "first_seen": "2026-12-05T22:39:11+00:00",
-      "last_seen": "2026-12-06T22:42:45+00:00",
+      "last_seen": "2026-12-08T04:53:19+00:00",
       "original_title": "2027 〈彩虹之境．光影故事〉 攝影徵件",
       "categories": [
         "影像",
@@ -1108,7 +974,7 @@
       "deadline_iso": "2027-02-25",
       "fingerprint": "作品公募arrivalgalleryブルックリンオープンコール:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n3m5tfffuk2c",
       "first_seen": "2026-12-02T13:41:27+00:00",
-      "last_seen": "2026-12-06T22:42:32+00:00",
+      "last_seen": "2026-12-08T04:53:05+00:00",
       "original_title": "【作品公募】Arrival Gallery ブルックリン・オープンコール",
       "categories": [
         "影像"
@@ -1291,7 +1157,7 @@
       "deadline_iso": "2027-04-30",
       "fingerprint": "萬家香第三十二屆童言童畫繪畫暨攝影作品徵選比賽:https://contest.beyondtime.com.tw/contest/f72aa9a7c03f6d0d",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-06T22:42:46+00:00",
+      "last_seen": "2026-12-08T04:53:19+00:00",
       "original_title": "萬家香第三十二屆童言童畫 繪畫暨攝影作品徵選比賽 剩 174 天 請見官網",
       "categories": [
         "影像",
@@ -2349,23 +2215,23 @@
     }
   ],
   "stats": {
-    "total": 31,
-    "with_deadline": 25,
-    "last_updated": "2026-12-06T22:42:46+00:00"
+    "total": 29,
+    "with_deadline": 23,
+    "last_updated": "2026-12-08T04:53:19+00:00"
   },
   "crawl_report": {
-    "started_at": "2026-12-06T22:44:00+00:00",
+    "started_at": "2026-12-08T04:54:03+00:00",
     "sources": [
       {
         "source": "文化部藝術進駐網中文版",
-        "status": "ok",
+        "status": "error",
         "candidates": 0,
         "accepted": 0,
         "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
-        "error": ""
+        "error": "HTTP Error 403: Forbidden"
       },
       {
         "source": "獎金獵人：藝術與攝影徵件",
@@ -2417,9 +2283,15 @@
         "candidates": 10,
         "accepted": 0,
         "rejected": 10,
-        "fetch_errors": 0,
+        "fetch_errors": 1,
         "fallback_fetches": 0,
-        "restricted_candidates": [],
+        "restricted_candidates": [
+          {
+            "title": "Apply Now",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSdt_xzVzR99UsoqzJSrQkmKH3lmrSoYMyoqR953XFsvMTgPUg/viewform",
+            "reason": "HTTP Error 401: Unauthorized"
+          }
+        ],
         "error": ""
       },
       {
@@ -2429,7 +2301,7 @@
         "accepted": 0,
         "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2461,31 +2333,49 @@
         "candidates": 10,
         "accepted": 0,
         "rejected": 10,
-        "fetch_errors": 0,
+        "fetch_errors": 1,
         "fallback_fetches": 0,
-        "restricted_candidates": [],
+        "restricted_candidates": [
+          {
+            "title": "Sign in - account.microsoft.com",
+            "url": "https://account.microsoft.com/account-checkup",
+            "reason": "HTTP Error 404: Not Found"
+          }
+        ],
         "error": ""
       },
       {
         "source": "非池中藝術網",
-        "status": "ok",
+        "status": "error",
         "candidates": 1,
-        "accepted": 1,
-        "rejected": 0,
-        "fetch_errors": 0,
-        "fallback_fetches": 2,
-        "restricted_candidates": [],
-        "error": ""
+        "accepted": 0,
+        "rejected": 1,
+        "fetch_errors": 1,
+        "fallback_fetches": 0,
+        "restricted_candidates": [
+          {
+            "title": "Basically any school app has tons of 1 star reviews from kids ... - Reddit",
+            "url": "https://www.reddit.com/r/KidsAreFuckingStupid/comments/1aqmref/basically_any_school_app_has_tons_of_1_star/",
+            "reason": "HTTP Error 403: Blocked"
+          }
+        ],
+        "error": "most candidate detail fetches failed"
       },
       {
         "source": "Bluesky｜每日關鍵字搜尋",
         "status": "ok",
-        "candidates": 30,
+        "candidates": 31,
         "accepted": 2,
-        "rejected": 28,
-        "fetch_errors": 0,
+        "rejected": 29,
+        "fetch_errors": 1,
         "fallback_fetches": 0,
-        "restricted_candidates": [],
+        "restricted_candidates": [
+          {
+            "title": "First Nations artist Brian Jungen to represent Canada at the 2028 Venice Biennale",
+            "url": "https://bsky.app/profile/theartnewspaper.com.web.brid.gy/post/3n3p2vyowcdy2",
+            "reason": "HTTP Error 404: Not Found"
+          }
+        ],
         "error": ""
       },
       {
@@ -2494,17 +2384,22 @@
         "candidates": 27,
         "accepted": 0,
         "rejected": 27,
-        "fetch_errors": 10,
+        "fetch_errors": 11,
         "fallback_fetches": 0,
         "restricted_candidates": [
           {
             "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-            "url": "https://mastodon.world/@iviira9/117733017029638327",
+            "url": "https://mastodon.world/@iviira9/117745015958313445",
             "reason": "hostname could not be resolved"
           },
           {
             "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
             "url": "https://mastodon.world/@iviira9/117711300971008317",
+            "reason": "hostname could not be resolved"
+          },
+          {
+            "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+            "url": "https://mastodon.world/@iviira9/117733017029638327",
             "reason": "hostname could not be resolved"
           },
           {
@@ -2520,11 +2415,6 @@
           {
             "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
             "url": "https://mastodon.world/@iviira9/117683169010464784",
-            "reason": "hostname could not be resolved"
-          },
-          {
-            "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-            "url": "https://mastodon.world/@iviira9/117721736429351951",
             "reason": "hostname could not be resolved"
           },
           {
@@ -2564,14 +2454,14 @@
       },
       {
         "source": "TAKE a SHOT 攝影徵件",
-        "status": "ok",
-        "candidates": 2,
+        "status": "error",
+        "candidates": 0,
         "accepted": 0,
-        "rejected": 2,
+        "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
-        "error": ""
+        "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "高雄國際機場攝影徵選",
@@ -2608,14 +2498,14 @@
       },
       {
         "source": "台北攝影學會攝影徵件",
-        "status": "ok",
-        "candidates": 4,
+        "status": "error",
+        "candidates": 0,
         "accepted": 0,
-        "rejected": 4,
+        "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
-        "error": ""
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
       },
       {
         "source": "全球攝影比賽即時情報",
@@ -2646,20 +2536,46 @@
         "accepted": 0,
         "rejected": 1,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
         "error": ""
       },
       {
         "source": "臺南市美術館 TAM+ 展覽計畫",
-        "status": "ok",
+        "status": "error",
         "candidates": 6,
         "accepted": 0,
         "rejected": 6,
-        "fetch_errors": 0,
+        "fetch_errors": 5,
         "fallback_fetches": 0,
-        "restricted_candidates": [],
-        "error": ""
+        "restricted_candidates": [
+          {
+            "title": "TAM+展覽計畫 TAM+CALL FOR EXHIBITIONS",
+            "url": "https://www.tnam.museum/exhibition/exhibition/exhibition-application",
+            "reason": "HTTP Error 500: Internal Server Error"
+          },
+          {
+            "title": "租借服務 Application Service",
+            "url": "https://www.tnam.museum/exhibition/application-service/application-place/introduction",
+            "reason": "HTTP Error 500: Internal Server Error"
+          },
+          {
+            "title": "申請流程 Application Procedure",
+            "url": "https://www.tnam.museum/exhibition/application-service/application-place/procedure",
+            "reason": "HTTP Error 500: Internal Server Error"
+          },
+          {
+            "title": "商業攝影/入館攝影（付費申請） Commercial Photography",
+            "url": "https://www.tnam.museum/exhibition/application-service/commercial-photography",
+            "reason": "HTTP Error 500: Internal Server Error"
+          },
+          {
+            "title": "戶外非商業攝影（免費申請） Outdoor Non-Commercial Photography",
+            "url": "https://www.tnam.museum/exhibition/application-service/outdoor-non-commercial-photography",
+            "reason": "HTTP Error 500: Internal Server Error"
+          }
+        ],
+        "error": "most candidate detail fetches failed"
       },
       {
         "source": "臺北市立美術館公開徵件",
@@ -2685,14 +2601,14 @@
       },
       {
         "source": "臺中市立美術館公開徵件",
-        "status": "ok",
-        "candidates": 3,
+        "status": "error",
+        "candidates": 0,
         "accepted": 0,
-        "rejected": 3,
+        "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
-        "error": ""
+        "error": "HTTP Error 404: Page Not Found"
       },
       {
         "source": "金車文藝中心展覽徵件",
@@ -2707,14 +2623,14 @@
       },
       {
         "source": "241藝術空間展覽徵件",
-        "status": "ok",
+        "status": "error",
         "candidates": 0,
         "accepted": 0,
         "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
-        "error": ""
+        "error": "HTTP Error 403: Forbidden"
       },
       {
         "source": "洪建全基金會雨棚計畫",
@@ -2828,14 +2744,14 @@
       },
       {
         "source": "Seoul Museum of Art｜Open Calls",
-        "status": "ok",
+        "status": "error",
         "candidates": 0,
         "accepted": 0,
         "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
-        "error": ""
+        "error": "HTTP Error 500: Internal Server Error"
       },
       {
         "source": "攝影專題人工查證庫",
@@ -2847,7 +2763,7 @@
         "error": ""
       }
     ],
-    "accepted": 9,
-    "errors": 3
+    "accepted": 8,
+    "errors": 11
   }
 }
