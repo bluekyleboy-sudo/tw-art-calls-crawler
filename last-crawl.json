@@ -1,16 +1,16 @@
 {
-  "started_at": "2026-12-08T04:54:03+00:00",
+  "started_at": "2026-12-09T01:49:46+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
-      "status": "error",
+      "status": "ok",
       "candidates": 0,
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 403: Forbidden"
+      "error": ""
     },
     {
       "source": "獎金獵人：藝術與攝影徵件",
@@ -37,11 +37,11 @@
     {
       "source": "Rimbun Dahan",
       "status": "ok",
-      "candidates": 7,
+      "candidates": 5,
       "accepted": 0,
-      "rejected": 7,
+      "rejected": 5,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -59,18 +59,12 @@
     {
       "source": "鴻梅國際藝術村",
       "status": "ok",
-      "candidates": 10,
+      "candidates": 6,
       "accepted": 0,
-      "rejected": 10,
-      "fetch_errors": 1,
-      "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "Apply Now",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdt_xzVzR99UsoqzJSrQkmKH3lmrSoYMyoqR953XFsvMTgPUg/viewform",
-          "reason": "HTTP Error 401: Unauthorized"
-        }
-      ],
+      "rejected": 6,
+      "fetch_errors": 0,
+      "fallback_fetches": 1,
+      "restricted_candidates": [],
       "error": ""
     },
     {
@@ -80,7 +74,7 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -112,49 +106,31 @@
       "candidates": 10,
       "accepted": 0,
       "rejected": 10,
-      "fetch_errors": 1,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "Sign in - account.microsoft.com",
-          "url": "https://account.microsoft.com/account-checkup",
-          "reason": "HTTP Error 404: Not Found"
-        }
-      ],
+      "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "非池中藝術網",
-      "status": "error",
+      "status": "ok",
       "candidates": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "fetch_errors": 1,
-      "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "Basically any school app has tons of 1 star reviews from kids ... - Reddit",
-          "url": "https://www.reddit.com/r/KidsAreFuckingStupid/comments/1aqmref/basically_any_school_app_has_tons_of_1_star/",
-          "reason": "HTTP Error 403: Blocked"
-        }
-      ],
-      "error": "most candidate detail fetches failed"
+      "accepted": 1,
+      "rejected": 0,
+      "fetch_errors": 0,
+      "fallback_fetches": 2,
+      "restricted_candidates": [],
+      "error": ""
     },
     {
       "source": "Bluesky｜每日關鍵字搜尋",
       "status": "ok",
       "candidates": 31,
-      "accepted": 2,
-      "rejected": 29,
-      "fetch_errors": 1,
+      "accepted": 3,
+      "rejected": 28,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "First Nations artist Brian Jungen to represent Canada at the 2028 Venice Biennale",
-          "url": "https://bsky.app/profile/theartnewspaper.com.web.brid.gy/post/3n3p2vyowcdy2",
-          "reason": "HTTP Error 404: Not Found"
-        }
-      ],
+      "restricted_candidates": [],
       "error": ""
     },
     {
@@ -163,12 +139,12 @@
       "candidates": 27,
       "accepted": 0,
       "rejected": 27,
-      "fetch_errors": 11,
+      "fetch_errors": 10,
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
           "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117745015958313445",
+          "url": "https://mastodon.world/@iviira9/117750411512216202",
           "reason": "hostname could not be resolved"
         },
         {
@@ -177,18 +153,23 @@
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117733017029638327",
-          "reason": "hostname could not be resolved"
-        },
-        {
           "title": "# sea # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # Open",
           "url": "https://mastodon.world/@iviira9/117704256430890700",
           "reason": "hostname could not be resolved"
         },
         {
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117745015958313445",
+          "reason": "hostname could not be resolved"
+        },
+        {
           "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
           "url": "https://mastodon.world/@iviira9/117688004031656743",
+          "reason": "hostname could not be resolved"
+        },
+        {
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117733017029638327",
           "reason": "hostname could not be resolved"
         },
         {
@@ -199,11 +180,6 @@
         {
           "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
           "url": "https://mastodon.world/@iviira9/117671242251993201",
-          "reason": "hostname could not be resolved"
-        },
-        {
-          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-          "url": "https://mastodon.world/@iviira9/117620220849080265",
           "reason": "hostname could not be resolved"
         }
       ],
@@ -233,14 +209,14 @@
     },
     {
       "source": "TAKE a SHOT 攝影徵件",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 2,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 2,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 404: Not Found"
+      "error": ""
     },
     {
       "source": "高雄國際機場攝影徵選",
@@ -260,7 +236,7 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -277,14 +253,14 @@
     },
     {
       "source": "台北攝影學會攝影徵件",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 4,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 4,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      "error": ""
     },
     {
       "source": "全球攝影比賽即時情報",
@@ -315,46 +291,20 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "臺南市美術館 TAM+ 展覽計畫",
-      "status": "error",
+      "status": "ok",
       "candidates": 6,
       "accepted": 0,
       "rejected": 6,
-      "fetch_errors": 5,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "TAM+展覽計畫 TAM+CALL FOR EXHIBITIONS",
-          "url": "https://www.tnam.museum/exhibition/exhibition/exhibition-application",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "租借服務 Application Service",
-          "url": "https://www.tnam.museum/exhibition/application-service/application-place/introduction",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "申請流程 Application Procedure",
-          "url": "https://www.tnam.museum/exhibition/application-service/application-place/procedure",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "商業攝影/入館攝影（付費申請） Commercial Photography",
-          "url": "https://www.tnam.museum/exhibition/application-service/commercial-photography",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "戶外非商業攝影（免費申請） Outdoor Non-Commercial Photography",
-          "url": "https://www.tnam.museum/exhibition/application-service/outdoor-non-commercial-photography",
-          "reason": "HTTP Error 500: Internal Server Error"
-        }
-      ],
-      "error": "most candidate detail fetches failed"
+      "restricted_candidates": [],
+      "error": ""
     },
     {
       "source": "臺北市立美術館公開徵件",
@@ -380,14 +330,14 @@
     },
     {
       "source": "臺中市立美術館公開徵件",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 3,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 3,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 404: Page Not Found"
+      "error": ""
     },
     {
       "source": "金車文藝中心展覽徵件",
@@ -402,14 +352,14 @@
     },
     {
       "source": "241藝術空間展覽徵件",
-      "status": "error",
+      "status": "ok",
       "candidates": 0,
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 403: Forbidden"
+      "error": ""
     },
     {
       "source": "洪建全基金會雨棚計畫",
@@ -523,14 +473,14 @@
     },
     {
       "source": "Seoul Museum of Art｜Open Calls",
-      "status": "error",
+      "status": "ok",
       "candidates": 0,
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": ""
     },
     {
       "source": "攝影專題人工查證庫",
@@ -542,6 +492,6 @@
       "error": ""
     }
   ],
-  "accepted": 8,
-  "errors": 11
+  "accepted": 10,
+  "errors": 3
 }
