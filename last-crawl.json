@@ -1,16 +1,16 @@
 {
-  "started_at": "2026-12-10T06:12:45+00:00",
+  "started_at": "2026-12-11T08:00:11+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
-      "status": "error",
+      "status": "ok",
       "candidates": 0,
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 403: Forbidden"
+      "error": ""
     },
     {
       "source": "獎金獵人：藝術與攝影徵件",
@@ -62,15 +62,9 @@
       "candidates": 10,
       "accepted": 0,
       "rejected": 10,
-      "fetch_errors": 1,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "Apply Now",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdt_xzVzR99UsoqzJSrQkmKH3lmrSoYMyoqR953XFsvMTgPUg/viewform",
-          "reason": "HTTP Error 401: Unauthorized"
-        }
-      ],
+      "restricted_candidates": [],
       "error": ""
     },
     {
@@ -80,7 +74,7 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -108,134 +102,51 @@
     },
     {
       "source": "ARTouch 典藏",
-      "status": "error",
+      "status": "ok",
       "candidates": 10,
       "accepted": 0,
       "rejected": 10,
-      "fetch_errors": 10,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "BIG W | How good's that",
-          "url": "https://www.bigw.com.au/",
-          "reason": "The read operation timed out"
-        },
-        {
-          "title": "Signup",
-          "url": "https://www.bigw.com.au/sign-up",
-          "reason": "The read operation timed out"
-        },
-        {
-          "title": "Welcome to BigW!",
-          "url": "http://deeplink.bigw.com.au/",
-          "reason": "The read operation timed out"
-        },
-        {
-          "title": "Home & Appliances - BIG W",
-          "url": "https://www.bigw.com.au/home/c/65",
-          "reason": "The read operation timed out"
-        },
-        {
-          "title": "Women's Maternity Clothes | BIG W",
-          "url": "https://www.bigw.com.au/womens-clothing-accessories/womens-maternity-clothes/c/6916",
-          "reason": "The read operation timed out"
-        },
-        {
-          "title": "Camping - BIG W",
-          "url": "https://www.bigw.com.au/sports-leisure/camping-outdoor/c/6712",
-          "reason": "The read operation timed out"
-        },
-        {
-          "title": "Crime & Thriller Books - BIG W",
-          "url": "https://www.bigw.com.au/books/fiction-books/crime-thriller-books/c/780104",
-          "reason": "The read operation timed out"
-        },
-        {
-          "title": "Kids Costumes - BIG W",
-          "url": "https://www.bigw.com.au/party/costumes-accessories/kids-costumes/c/720204",
-          "reason": "The read operation timed out"
-        }
-      ],
-      "error": "most candidate detail fetches failed"
+      "restricted_candidates": [],
+      "error": ""
     },
     {
       "source": "非池中藝術網",
-      "status": "error",
-      "candidates": 10,
-      "accepted": 0,
-      "rejected": 10,
-      "fetch_errors": 9,
-      "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "creating a reverse method for a python list from scratch",
-          "url": "https://stackoverflow.com/questions/5249348/creating-a-reverse-method-for-a-python-list-from-scratch",
-          "reason": "HTTP Error 403: Forbidden"
-        },
-        {
-          "title": "How to create/write a simple XML parser from scratch?",
-          "url": "https://stackoverflow.com/questions/6239756/how-to-create-write-a-simple-xml-parser-from-scratch",
-          "reason": "HTTP Error 403: Forbidden"
-        },
-        {
-          "title": "No Option for \"SFDX:Authorize an Org\" command in VS Code ... - salesforcedx",
-          "url": "https://salesforce.stackexchange.com/questions/242581/no-option-for-sfdxauthorize-an-org-command-in-vs-code-command-palette",
-          "reason": "HTTP Error 403: Forbidden"
-        },
-        {
-          "title": "sfdx is not recognized as an internal or external command",
-          "url": "https://salesforce.stackexchange.com/questions/163795/sfdx-is-not-recognized-as-an-internal-or-external-command",
-          "reason": "HTTP Error 403: Forbidden"
-        },
-        {
-          "title": "How to use Scratch Files in Android Studio? - Stack Overflow",
-          "url": "https://stackoverflow.com/questions/53711068/how-to-use-scratch-files-in-android-studio",
-          "reason": "HTTP Error 403: Forbidden"
-        },
-        {
-          "title": "Get follower count on Scratch (API) - Stack Overflow",
-          "url": "https://stackoverflow.com/questions/55838824/get-follower-count-on-scratch-api",
-          "reason": "HTTP Error 403: Forbidden"
-        },
-        {
-          "title": "Getting a simple Neural Network to work from scratch in C++",
-          "url": "https://stackoverflow.com/questions/2019056/getting-a-simple-neural-network-to-work-from-scratch-in-c",
-          "reason": "HTTP Error 403: Forbidden"
-        },
-        {
-          "title": "Where are Postman collections saved? - Stack Overflow",
-          "url": "https://stackoverflow.com/questions/47399809/where-are-postman-collections-saved",
-          "reason": "HTTP Error 403: Forbidden"
-        }
-      ],
-      "error": "most candidate detail fetches failed"
+      "status": "ok",
+      "candidates": 1,
+      "accepted": 1,
+      "rejected": 0,
+      "fetch_errors": 0,
+      "fallback_fetches": 2,
+      "restricted_candidates": [],
+      "error": ""
     },
     {
       "source": "Bluesky｜每日關鍵字搜尋",
       "status": "ok",
-      "candidates": 31,
+      "candidates": 32,
       "accepted": 2,
-      "rejected": 29,
-      "fetch_errors": 1,
+      "rejected": 30,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "First Nations artist Brian Jungen to represent Canada at the 2028 Venice Biennale",
-          "url": "https://bsky.app/profile/theartnewspaper.com.web.brid.gy/post/3n3p2vyowcdy2",
-          "reason": "HTTP Error 404: Not Found"
-        }
-      ],
+      "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "Mastodon｜每日 hashtag 搜尋",
       "status": "ok",
-      "candidates": 30,
+      "candidates": 31,
       "accepted": 0,
-      "rejected": 30,
-      "fetch_errors": 10,
+      "rejected": 31,
+      "fetch_errors": 11,
       "fallback_fetches": 0,
       "restricted_candidates": [
+        {
+          "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
+          "url": "https://mastodon.world/@iviira9/117763384354568689",
+          "reason": "hostname could not be resolved"
+        },
         {
           "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
           "url": "https://mastodon.world/@iviira9/117711300971008317",
@@ -270,11 +181,6 @@
           "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
           "url": "https://mastodon.world/@iviira9/117683169010464784",
           "reason": "hostname could not be resolved"
-        },
-        {
-          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-          "url": "https://mastodon.world/@iviira9/117671242251993201",
-          "reason": "hostname could not be resolved"
         }
       ],
       "error": ""
@@ -303,14 +209,14 @@
     },
     {
       "source": "TAKE a SHOT 攝影徵件",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 2,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 2,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 404: Not Found"
+      "error": ""
     },
     {
       "source": "高雄國際機場攝影徵選",
@@ -347,14 +253,14 @@
     },
     {
       "source": "台北攝影學會攝影徵件",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 4,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 4,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      "error": ""
     },
     {
       "source": "全球攝影比賽即時情報",
@@ -385,46 +291,20 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "臺南市美術館 TAM+ 展覽計畫",
-      "status": "error",
+      "status": "ok",
       "candidates": 6,
       "accepted": 0,
       "rejected": 6,
-      "fetch_errors": 5,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "TAM+展覽計畫 TAM+CALL FOR EXHIBITIONS",
-          "url": "https://www.tnam.museum/exhibition/exhibition/exhibition-application",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "租借服務 Application Service",
-          "url": "https://www.tnam.museum/exhibition/application-service/application-place/introduction",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "申請流程 Application Procedure",
-          "url": "https://www.tnam.museum/exhibition/application-service/application-place/procedure",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "商業攝影/入館攝影（付費申請） Commercial Photography",
-          "url": "https://www.tnam.museum/exhibition/application-service/commercial-photography",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "戶外非商業攝影（免費申請） Outdoor Non-Commercial Photography",
-          "url": "https://www.tnam.museum/exhibition/application-service/outdoor-non-commercial-photography",
-          "reason": "HTTP Error 500: Internal Server Error"
-        }
-      ],
-      "error": "most candidate detail fetches failed"
+      "restricted_candidates": [],
+      "error": ""
     },
     {
       "source": "臺北市立美術館公開徵件",
@@ -450,14 +330,14 @@
     },
     {
       "source": "臺中市立美術館公開徵件",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 3,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 3,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 404: Page Not Found"
+      "error": ""
     },
     {
       "source": "金車文藝中心展覽徵件",
@@ -472,14 +352,14 @@
     },
     {
       "source": "241藝術空間展覽徵件",
-      "status": "error",
+      "status": "ok",
       "candidates": 0,
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 403: Forbidden"
+      "error": ""
     },
     {
       "source": "洪建全基金會雨棚計畫",
@@ -593,14 +473,14 @@
     },
     {
       "source": "Seoul Museum of Art｜Open Calls",
-      "status": "error",
+      "status": "ok",
       "candidates": 0,
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": ""
     },
     {
       "source": "攝影專題人工查證庫",
@@ -612,6 +492,6 @@
       "error": ""
     }
   ],
-  "accepted": 8,
-  "errors": 12
+  "accepted": 9,
+  "errors": 3
 }
