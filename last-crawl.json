@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-11T08:00:11+00:00",
+  "started_at": "2026-12-12T08:07:53+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -125,9 +125,9 @@
     {
       "source": "Bluesky｜每日關鍵字搜尋",
       "status": "ok",
-      "candidates": 32,
-      "accepted": 2,
-      "rejected": 30,
+      "candidates": 34,
+      "accepted": 3,
+      "rejected": 31,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -153,11 +153,6 @@
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117750411512216202",
-          "reason": "hostname could not be resolved"
-        },
-        {
           "title": "# sea # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # Open",
           "url": "https://mastodon.world/@iviira9/117704256430890700",
           "reason": "hostname could not be resolved"
@@ -169,17 +164,22 @@
         },
         {
           "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117745015958313445",
-          "reason": "hostname could not be resolved"
-        },
-        {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117733017029638327",
+          "url": "https://mastodon.world/@iviira9/117750411512216202",
           "reason": "hostname could not be resolved"
         },
         {
           "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
           "url": "https://mastodon.world/@iviira9/117683169010464784",
+          "reason": "hostname could not be resolved"
+        },
+        {
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117745015958313445",
+          "reason": "hostname could not be resolved"
+        },
+        {
+          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
+          "url": "https://mastodon.world/@iviira9/117671242251993201",
           "reason": "hostname could not be resolved"
         }
       ],
@@ -492,6 +492,6 @@
       "error": ""
     }
   ],
-  "accepted": 9,
+  "accepted": 10,
   "errors": 3
 }
