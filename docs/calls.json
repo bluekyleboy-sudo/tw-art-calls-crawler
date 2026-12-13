@@ -13,7 +13,7 @@
       "deadline_iso": "2026-12-13",
       "fingerprint": "全球攝影比賽即時情報:https://alloragallery.com/open-call-roads-bridges",
       "first_seen": "2026-12-05T22:39:11+00:00",
-      "last_seen": "2026-12-12T08:06:20+00:00",
+      "last_seen": "2026-12-13T06:18:10+00:00",
       "original_title": "全球攝影比賽即時情報",
       "categories": [
         "影像",
@@ -22,6 +22,86 @@
       "opening_inferred": true,
       "display_opening_iso": "",
       "country": "",
+      "suggested_grants": [
+        {
+          "title": "國家文化藝術基金會｜常態補助",
+          "url": "https://www.ncafroc.org.tw/founding.aspx",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國內駐村",
+            "國外駐村"
+          ]
+        },
+        {
+          "title": "文化部｜國際文化交流補助",
+          "url": "https://law.moc.gov.tw/LawContent.aspx?id=FL047451",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國外駐村"
+          ]
+        },
+        {
+          "title": "文化部｜科技藝術創作發展補助",
+          "url": "https://law.moc.gov.tw/LawContent.aspx?id=GL001286",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        },
+        {
+          "title": "文化部｜扶植青年藝術發展補助",
+          "url": "https://grants.moc.gov.tw/",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國內駐村"
+          ]
+        },
+        {
+          "title": "臺灣美術基金會／藝術銀行",
+          "url": "https://www.tfaf.org.tw/",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        },
+        {
+          "title": "王源林文化藝術基金會",
+          "url": "https://wylf.org.tw/",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "title": "A Smith Gallery",
+      "url": "https://contest.beyondtime.com.tw/contest/8a544f83b271800d/",
+      "application_url": "https://asmithgallery.com/application/",
+      "source": "全球攝影比賽即時情報",
+      "category": "影像",
+      "region": "臺灣",
+      "notes": "截止日期 2026/12/14 加入行事曆 Google 日曆 報名費 請見官網 主題標籤 綜合 徵件內容 國際攝影比賽",
+      "opening_iso": "",
+      "deadline_iso": "2026-12-14",
+      "fingerprint": "asmithgallery:https://contest.beyondtime.com.tw/contest/8a544f83b271800d",
+      "first_seen": "2026-12-13T06:18:10+00:00",
+      "last_seen": "2026-12-13T06:18:10+00:00",
+      "original_title": "A Smith Gallery",
+      "categories": [
+        "影像",
+        "競賽獎項"
+      ],
+      "opening_inferred": true,
+      "display_opening_iso": "",
+      "country": "臺灣",
       "suggested_grants": [
         {
           "title": "國家文化藝術基金會｜常態補助",
@@ -156,6 +236,166 @@
             "臺北",
             "台北",
             "Taipei"
+          ]
+        },
+        {
+          "title": "臺灣美術基金會／藝術銀行",
+          "url": "https://www.tfaf.org.tw/",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        },
+        {
+          "title": "王源林文化藝術基金會",
+          "url": "https://wylf.org.tw/",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "title": "The Room Next Door 國際攝影徵件",
+      "url": "https://contest.beyondtime.com.tw/contest/3c8a6826e027cfa6/",
+      "application_url": "https://contest.beyondtime.com.tw/submit/",
+      "source": "全球攝影比賽即時情報",
+      "category": "影像",
+      "region": "臺灣",
+      "notes": "截止日期 2026/12/15 加入行事曆 Google 日曆 報名費 請見官網 獎項 $1,000 Cash Awards 這是最高獎項的金額，其他名次另計",
+      "opening_iso": "",
+      "deadline_iso": "2026-12-15",
+      "fingerprint": "theroomnextdoor國際攝影徵件:https://contest.beyondtime.com.tw/contest/3c8a6826e027cfa6",
+      "first_seen": "2026-12-13T06:18:11+00:00",
+      "last_seen": "2026-12-13T06:18:11+00:00",
+      "original_title": "The Room Next Door 國際攝影徵件",
+      "categories": [
+        "影像",
+        "競賽獎項"
+      ],
+      "opening_inferred": true,
+      "display_opening_iso": "",
+      "country": "臺灣",
+      "suggested_grants": [
+        {
+          "title": "國家文化藝術基金會｜常態補助",
+          "url": "https://www.ncafroc.org.tw/founding.aspx",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國內駐村",
+            "國外駐村"
+          ]
+        },
+        {
+          "title": "文化部｜國際文化交流補助",
+          "url": "https://law.moc.gov.tw/LawContent.aspx?id=FL047451",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國外駐村"
+          ]
+        },
+        {
+          "title": "文化部｜科技藝術創作發展補助",
+          "url": "https://law.moc.gov.tw/LawContent.aspx?id=GL001286",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        },
+        {
+          "title": "文化部｜扶植青年藝術發展補助",
+          "url": "https://grants.moc.gov.tw/",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國內駐村"
+          ]
+        },
+        {
+          "title": "臺灣美術基金會／藝術銀行",
+          "url": "https://www.tfaf.org.tw/",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        },
+        {
+          "title": "王源林文化藝術基金會",
+          "url": "https://wylf.org.tw/",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "title": "全球攝影比賽即時情報",
+      "url": "https://www.decagongallery.com/calls-and-opportunities",
+      "application_url": "https://www.decagongallery.com/submit",
+      "source": "全球攝影比賽即時情報",
+      "category": "影像",
+      "region": "歐美",
+      "notes": "Deadline December 15, 2026, 11:59 p.m. ET · $1,000 Cash Awards · Juror: Susan Bright Spotlight · Open What the Streets Hold What becomes visible when no one is performing Deadline January",
+      "opening_iso": "",
+      "deadline_iso": "2026-12-15",
+      "fingerprint": "全球攝影比賽即時情報:https://www.decagongallery.com/calls-and-opportunities",
+      "first_seen": "2026-12-13T06:18:11+00:00",
+      "last_seen": "2026-12-13T06:18:11+00:00",
+      "original_title": "全球攝影比賽即時情報",
+      "categories": [
+        "影像",
+        "競賽獎項"
+      ],
+      "opening_inferred": true,
+      "display_opening_iso": "",
+      "country": "美國",
+      "suggested_grants": [
+        {
+          "title": "國家文化藝術基金會｜常態補助",
+          "url": "https://www.ncafroc.org.tw/founding.aspx",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國內駐村",
+            "國外駐村"
+          ]
+        },
+        {
+          "title": "文化部｜國際文化交流補助",
+          "url": "https://law.moc.gov.tw/LawContent.aspx?id=FL047451",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國外駐村"
+          ]
+        },
+        {
+          "title": "文化部｜科技藝術創作發展補助",
+          "url": "https://law.moc.gov.tw/LawContent.aspx?id=GL001286",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        },
+        {
+          "title": "文化部｜扶植青年藝術發展補助",
+          "url": "https://grants.moc.gov.tw/",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國內駐村"
           ]
         },
         {
@@ -523,7 +763,7 @@
       "deadline_iso": "2026-12-31",
       "fingerprint": "作品公募締切12月31日arrivalgalleryロンドンショーケース:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n3widjb7x22t",
       "first_seen": "2026-12-05T22:38:56+00:00",
-      "last_seen": "2026-12-12T08:06:11+00:00",
+      "last_seen": "2026-12-13T06:18:05+00:00",
       "original_title": "【作品公募・締切12月31日】Arrival Gallery ロンドン・ショーケース",
       "categories": [
         "影像"
@@ -757,12 +997,12 @@
       "source": "全球攝影比賽即時情報",
       "category": "影像",
       "region": "臺灣",
-      "notes": "截止日期 2027/01/12 加入行事曆 Google 日曆 報名費 請見官網 獎項 Winner receives $25,000 這是最高獎項的金額，其他名次另計",
+      "notes": "截止日期 2027/01/12 加入行事曆 Google 日曆 報名費 請見官網 獎項 The winner receives $25,000 這是最高獎項的金額，其他名次另計",
       "opening_iso": "",
       "deadline_iso": "2027-01-12",
       "fingerprint": "第20屆索尼世界攝影大獎不限拍攝器材免費徵件中最高獎金25000美金:https://contest.beyondtime.com.tw/contest/23304e30bbfaf512",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-12T08:06:20+00:00",
+      "last_seen": "2026-12-13T06:18:10+00:00",
       "original_title": "第20屆索尼世界攝影大獎 不限拍攝器材免費徵件中～最高獎金25000美金",
       "categories": [
         "影像",
@@ -842,7 +1082,7 @@
       "deadline_iso": "2027-01-18",
       "fingerprint": "callforartists:https://bsky.app/profile/artsallianceofstfd.bsky.social/post/3n4ga46hvus2i",
       "first_seen": "2026-12-12T08:06:11+00:00",
-      "last_seen": "2026-12-12T08:06:11+00:00",
+      "last_seen": "2026-12-13T06:17:59+00:00",
       "original_title": "CALL FOR ARTISTS",
       "categories": [
         "影像"
@@ -921,7 +1161,7 @@
       "deadline_iso": "2027-01-31",
       "fingerprint": "2027彩虹之境光影故事攝影徵件:https://contest.beyondtime.com.tw/contest/75fdf3f5264b5a3f",
       "first_seen": "2026-12-05T22:39:11+00:00",
-      "last_seen": "2026-12-12T08:06:20+00:00",
+      "last_seen": "2026-12-13T06:18:10+00:00",
       "original_title": "2027 〈彩虹之境．光影故事〉 攝影徵件",
       "categories": [
         "影像",
@@ -1081,7 +1321,7 @@
       "deadline_iso": "2027-02-25",
       "fingerprint": "作品公募arrivalgalleryブルックリンオープンコール:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n3m5tfffuk2c",
       "first_seen": "2026-12-02T13:41:27+00:00",
-      "last_seen": "2026-12-12T08:06:11+00:00",
+      "last_seen": "2026-12-13T06:18:05+00:00",
       "original_title": "【作品公募】Arrival Gallery ブルックリン・オープンコール",
       "categories": [
         "影像"
@@ -1259,12 +1499,12 @@
       "source": "全球攝影比賽即時情報",
       "category": "影像",
       "region": "臺灣",
-      "notes": "截止日期 2027/04/30 加入行事曆 Google 日曆 報名費 請見官網 主題標籤 風景 徵件內容 萬家香舉辦第三十二屆童言童畫繪畫暨攝影作品徵選比賽，邀請大眾以「永續共生」為主題進行創作，透過純真視角看見守護大地的希望",
+      "notes": "截止日期 2027/04/30 加入行事曆 Google 日曆 報名費 請見官網 主題標籤 風景 徵件內容 萬家香舉辦第三十二屆童言童畫繪畫暨攝影作品徵選比賽，邀請大眾以「永續共生」為主題進行創作，從純真無瑕的視角看見新希望",
       "opening_iso": "",
       "deadline_iso": "2027-04-30",
       "fingerprint": "萬家香第三十二屆童言童畫繪畫暨攝影作品徵選比賽:https://contest.beyondtime.com.tw/contest/f72aa9a7c03f6d0d",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-12T08:06:20+00:00",
+      "last_seen": "2026-12-13T06:18:10+00:00",
       "original_title": "萬家香第三十二屆童言童畫 繪畫暨攝影作品徵選比賽 剩 174 天 請見官網",
       "categories": [
         "影像",
@@ -1624,12 +1864,12 @@
       "source": "非池中藝術網",
       "category": "展覽徵件",
       "region": "臺灣",
-      "notes": "截止日期：2027-12-31 384 days left [](https://artemperor.tw/resources/953) ### [徵件補助](https://artemperor.tw/resources/953)## [天成文旅 華山町：【【日夜流動的藝術場域 天成文旅-華山町藝術展覽徵件計畫】】](https://artemperor.tw/",
+      "notes": "截止日期：2027-12-31 383 days left [](https://artemperor.tw/resources/953) ### [徵件補助](https://artemperor.tw/resources/953)## [天成文旅 華山町：【【日夜流動的藝術場域 天成文旅-華山町藝術展覽徵件計畫】】](https://artemperor.tw/",
       "opening_iso": "",
       "deadline_iso": "2027-12-31",
       "fingerprint": "非池中藝術網:https://artemperor.tw/resources",
       "first_seen": "2026-08-09T16:35:31+00:00",
-      "last_seen": "2026-12-12T08:06:19+00:00",
+      "last_seen": "2026-12-13T06:18:10+00:00",
       "original_title": "非池中藝術網 – 全台各類藝文補助徵件，最完整比賽徵選資訊",
       "categories": [
         "展覽徵件",
@@ -2322,12 +2562,12 @@
     }
   ],
   "stats": {
-    "total": 30,
-    "with_deadline": 24,
-    "last_updated": "2026-12-12T08:06:20+00:00"
+    "total": 33,
+    "with_deadline": 27,
+    "last_updated": "2026-12-13T06:18:11+00:00"
   },
   "crawl_report": {
-    "started_at": "2026-12-12T08:07:53+00:00",
+    "started_at": "2026-12-13T06:19:19+00:00",
     "sources": [
       {
         "source": "文化部藝術進駐網中文版",
@@ -2402,7 +2642,7 @@
         "accepted": 0,
         "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2593,9 +2833,9 @@
       {
         "source": "全球攝影比賽即時情報",
         "status": "ok",
-        "candidates": 5,
-        "accepted": 5,
-        "rejected": 0,
+        "candidates": 10,
+        "accepted": 8,
+        "rejected": 2,
         "fetch_errors": 0,
         "fallback_fetches": 0,
         "restricted_candidates": [],
@@ -2619,7 +2859,7 @@
         "accepted": 0,
         "rejected": 1,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2681,9 +2921,9 @@
       {
         "source": "241藝術空間展覽徵件",
         "status": "ok",
-        "candidates": 0,
+        "candidates": 1,
         "accepted": 0,
-        "rejected": 0,
+        "rejected": 1,
         "fetch_errors": 0,
         "fallback_fetches": 1,
         "restricted_candidates": [],
@@ -2820,7 +3060,7 @@
         "error": ""
       }
     ],
-    "accepted": 10,
+    "accepted": 13,
     "errors": 3
   }
 }
