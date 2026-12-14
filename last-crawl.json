@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-13T06:19:19+00:00",
+  "started_at": "2026-12-14T06:14:31+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -266,8 +266,8 @@
       "source": "全球攝影比賽即時情報",
       "status": "ok",
       "candidates": 10,
-      "accepted": 8,
-      "rejected": 2,
+      "accepted": 7,
+      "rejected": 3,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -353,9 +353,9 @@
     {
       "source": "241藝術空間展覽徵件",
       "status": "ok",
-      "candidates": 1,
+      "candidates": 0,
       "accepted": 0,
-      "rejected": 1,
+      "rejected": 0,
       "fetch_errors": 0,
       "fallback_fetches": 1,
       "restricted_candidates": [],
@@ -492,6 +492,6 @@
       "error": ""
     }
   ],
-  "accepted": 13,
+  "accepted": 12,
   "errors": 3
 }
