@@ -1,86 +1,6 @@
 {
   "opportunities": [
     {
-      "id": 174,
-      "title": "A Smith Gallery",
-      "url": "https://contest.beyondtime.com.tw/contest/8a544f83b271800d/",
-      "application_url": "https://asmithgallery.com/application/",
-      "source": "全球攝影比賽即時情報",
-      "category": "影像",
-      "region": "臺灣",
-      "notes": "截止日期 2026/12/14 加入行事曆 Google 日曆 報名費 請見官網 主題標籤 綜合 徵件內容 國際攝影比賽",
-      "opening_iso": "",
-      "deadline_iso": "2026-12-14",
-      "fingerprint": "asmithgallery:https://contest.beyondtime.com.tw/contest/8a544f83b271800d",
-      "first_seen": "2026-12-13T06:18:10+00:00",
-      "last_seen": "2026-12-14T06:13:19+00:00",
-      "original_title": "A Smith Gallery",
-      "categories": [
-        "影像",
-        "競賽獎項"
-      ],
-      "opening_inferred": true,
-      "display_opening_iso": "",
-      "country": "臺灣",
-      "suggested_grants": [
-        {
-          "title": "國家文化藝術基金會｜常態補助",
-          "url": "https://www.ncafroc.org.tw/founding.aspx",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜國際文化交流補助",
-          "url": "https://law.moc.gov.tw/LawContent.aspx?id=FL047451",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜科技藝術創作發展補助",
-          "url": "https://law.moc.gov.tw/LawContent.aspx?id=GL001286",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        },
-        {
-          "title": "文化部｜扶植青年藝術發展補助",
-          "url": "https://grants.moc.gov.tw/",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村"
-          ]
-        },
-        {
-          "title": "臺灣美術基金會／藝術銀行",
-          "url": "https://www.tfaf.org.tw/",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        },
-        {
-          "title": "王源林文化藝術基金會",
-          "url": "https://wylf.org.tw/",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        }
-      ]
-    },
-    {
       "id": 124,
       "title": "2026【第十九屆 台北攝影獎】徵件",
       "url": "https://photocontest.dace.com.tw/contest/67d5e81be3101a8d/",
@@ -189,7 +109,7 @@
       "deadline_iso": "2026-12-15",
       "fingerprint": "theroomnextdoor國際攝影徵件:https://contest.beyondtime.com.tw/contest/3c8a6826e027cfa6",
       "first_seen": "2026-12-13T06:18:11+00:00",
-      "last_seen": "2026-12-14T06:13:20+00:00",
+      "last_seen": "2026-12-15T12:31:28+00:00",
       "original_title": "The Room Next Door 國際攝影徵件",
       "categories": [
         "影像",
@@ -269,7 +189,7 @@
       "deadline_iso": "2026-12-15",
       "fingerprint": "全球攝影比賽即時情報:https://www.decagongallery.com/calls-and-opportunities",
       "first_seen": "2026-12-13T06:18:11+00:00",
-      "last_seen": "2026-12-14T06:13:20+00:00",
+      "last_seen": "2026-12-15T12:31:28+00:00",
       "original_title": "全球攝影比賽即時情報",
       "categories": [
         "影像",
@@ -683,7 +603,7 @@
       "deadline_iso": "2026-12-31",
       "fingerprint": "作品公募締切12月31日arrivalgalleryロンドンショーケース:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n3widjb7x22t",
       "first_seen": "2026-12-05T22:38:56+00:00",
-      "last_seen": "2026-12-14T06:13:16+00:00",
+      "last_seen": "2026-12-15T12:31:22+00:00",
       "original_title": "【作品公募・締切12月31日】Arrival Gallery ロンドン・ショーケース",
       "categories": [
         "影像"
@@ -922,7 +842,7 @@
       "deadline_iso": "2027-01-12",
       "fingerprint": "第20屆索尼世界攝影大獎不限拍攝器材免費徵件中最高獎金25000美金:https://contest.beyondtime.com.tw/contest/23304e30bbfaf512",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-14T06:13:19+00:00",
+      "last_seen": "2026-12-15T12:31:27+00:00",
       "original_title": "第20屆索尼世界攝影大獎 不限拍攝器材免費徵件中～最高獎金25000美金",
       "categories": [
         "影像",
@@ -1002,7 +922,7 @@
       "deadline_iso": "2027-01-18",
       "fingerprint": "callforartists:https://bsky.app/profile/artsallianceofstfd.bsky.social/post/3n4ga46hvus2i",
       "first_seen": "2026-12-12T08:06:11+00:00",
-      "last_seen": "2026-12-14T06:13:11+00:00",
+      "last_seen": "2026-12-15T12:31:16+00:00",
       "original_title": "CALL FOR ARTISTS",
       "categories": [
         "影像"
@@ -1081,7 +1001,7 @@
       "deadline_iso": "2027-01-31",
       "fingerprint": "2027彩虹之境光影故事攝影徵件:https://contest.beyondtime.com.tw/contest/75fdf3f5264b5a3f",
       "first_seen": "2026-12-05T22:39:11+00:00",
-      "last_seen": "2026-12-14T06:13:19+00:00",
+      "last_seen": "2026-12-15T12:31:27+00:00",
       "original_title": "2027 〈彩虹之境．光影故事〉 攝影徵件",
       "categories": [
         "影像",
@@ -1241,8 +1161,87 @@
       "deadline_iso": "2027-02-25",
       "fingerprint": "作品公募arrivalgalleryブルックリンオープンコール:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n3m5tfffuk2c",
       "first_seen": "2026-12-02T13:41:27+00:00",
-      "last_seen": "2026-12-14T06:13:16+00:00",
+      "last_seen": "2026-12-15T12:31:22+00:00",
       "original_title": "【作品公募】Arrival Gallery ブルックリン・オープンコール",
+      "categories": [
+        "影像"
+      ],
+      "opening_inferred": true,
+      "display_opening_iso": "",
+      "country": "日本",
+      "suggested_grants": [
+        {
+          "title": "國家文化藝術基金會｜常態補助",
+          "url": "https://www.ncafroc.org.tw/founding.aspx",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國內駐村",
+            "國外駐村"
+          ]
+        },
+        {
+          "title": "文化部｜國際文化交流補助",
+          "url": "https://law.moc.gov.tw/LawContent.aspx?id=FL047451",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國外駐村"
+          ]
+        },
+        {
+          "title": "文化部｜科技藝術創作發展補助",
+          "url": "https://law.moc.gov.tw/LawContent.aspx?id=GL001286",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        },
+        {
+          "title": "文化部｜扶植青年藝術發展補助",
+          "url": "https://grants.moc.gov.tw/",
+          "categories": [
+            "影像",
+            "當代藝術",
+            "展覽徵件",
+            "國內駐村"
+          ]
+        },
+        {
+          "title": "臺灣美術基金會／藝術銀行",
+          "url": "https://www.tfaf.org.tw/",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        },
+        {
+          "title": "王源林文化藝術基金會",
+          "url": "https://wylf.org.tw/",
+          "categories": [
+            "影像",
+            "當代藝術"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "title": "【作品公募】Arrival Gallery 大阪ショーケース",
+      "url": "https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n4pec3ezmk2m",
+      "application_url": "https://arrivalgallery.myflodesk.com/osakaapril2027",
+      "source": "Bluesky｜Arrival Gallery 日本 (@arrivalgallery-jp.bsky.social)",
+      "category": "影像",
+      "region": "亞洲",
+      "notes": "Deadline 18th March 2027 Submit your work for review. If selected, you'll receive the full format, fee, timeline and preparation details before confirming your place. Current Osaka release",
+      "opening_iso": "",
+      "deadline_iso": "2027-03-18",
+      "fingerprint": "作品公募arrivalgallery大阪ショーケース:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n4pec3ezmk2m",
+      "first_seen": "2026-12-15T12:31:16+00:00",
+      "last_seen": "2026-12-15T12:31:16+00:00",
+      "original_title": "【作品公募】Arrival Gallery 大阪ショーケース",
       "categories": [
         "影像"
       ],
@@ -1424,7 +1423,7 @@
       "deadline_iso": "2027-04-30",
       "fingerprint": "萬家香第三十二屆童言童畫繪畫暨攝影作品徵選比賽:https://contest.beyondtime.com.tw/contest/f72aa9a7c03f6d0d",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-14T06:13:19+00:00",
+      "last_seen": "2026-12-15T12:31:27+00:00",
       "original_title": "萬家香第三十二屆童言童畫 繪畫暨攝影作品徵選比賽 剩 174 天 請見官網",
       "categories": [
         "影像",
@@ -1784,12 +1783,12 @@
       "source": "非池中藝術網",
       "category": "展覽徵件",
       "region": "臺灣",
-      "notes": "截止日期：2027-12-31 382 days left [](https://artemperor.tw/resources/953) ### [徵件補助](https://artemperor.tw/resources/953)## [天成文旅 華山町：【【日夜流動的藝術場域 天成文旅-華山町藝術展覽徵件計畫】】](https://artemperor.tw/",
+      "notes": "截止日期：2027-12-31 381 days left [](https://artemperor.tw/resources/994) ### [徵件補助](https://artemperor.tw/resources/994)## [米豆藝術空間：【2027 米豆藝術空間第二屆策展徵件】](https://artemperor.tw/resources/99",
       "opening_iso": "",
       "deadline_iso": "2027-12-31",
       "fingerprint": "非池中藝術網:https://artemperor.tw/resources",
       "first_seen": "2026-08-09T16:35:31+00:00",
-      "last_seen": "2026-12-14T06:13:17+00:00",
+      "last_seen": "2026-12-15T12:31:26+00:00",
       "original_title": "非池中藝術網 – 全台各類藝文補助徵件，最完整比賽徵選資訊",
       "categories": [
         "展覽徵件",
@@ -2484,10 +2483,10 @@
   "stats": {
     "total": 32,
     "with_deadline": 26,
-    "last_updated": "2026-12-14T06:13:20+00:00"
+    "last_updated": "2026-12-15T12:31:28+00:00"
   },
   "crawl_report": {
-    "started_at": "2026-12-14T06:14:31+00:00",
+    "started_at": "2026-12-15T12:32:51+00:00",
     "sources": [
       {
         "source": "文化部藝術進駐網中文版",
@@ -2562,7 +2561,7 @@
         "accepted": 0,
         "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 0,
+        "fallback_fetches": 1,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2580,9 +2579,9 @@
       {
         "source": "C-LAB 臺灣當代文化實驗場",
         "status": "ok",
-        "candidates": 5,
+        "candidates": 7,
         "accepted": 0,
-        "rejected": 5,
+        "rejected": 7,
         "fetch_errors": 0,
         "fallback_fetches": 0,
         "restricted_candidates": [],
@@ -2594,9 +2593,15 @@
         "candidates": 10,
         "accepted": 0,
         "rejected": 10,
-        "fetch_errors": 0,
+        "fetch_errors": 1,
         "fallback_fetches": 0,
-        "restricted_candidates": [],
+        "restricted_candidates": [
+          {
+            "title": "NBA Rookie Rankings - RealGM",
+            "url": "https://basketball.realgm.com/nba/rookie-rankings/2026",
+            "reason": "HTTP Error 403: Forbidden"
+          }
+        ],
         "error": ""
       },
       {
@@ -2613,12 +2618,18 @@
       {
         "source": "Bluesky｜每日關鍵字搜尋",
         "status": "ok",
-        "candidates": 34,
-        "accepted": 3,
+        "candidates": 35,
+        "accepted": 4,
         "rejected": 31,
-        "fetch_errors": 0,
+        "fetch_errors": 1,
         "fallback_fetches": 0,
-        "restricted_candidates": [],
+        "restricted_candidates": [
+          {
+            "title": "The Lofton Hotel in downtown Minneapolis is launching an artist residency, a first for the city'",
+            "url": "https://bsky.app/profile/bizjournals.com/post/3n4hk6tcrgj2w",
+            "reason": "HTTP Error 403: Forbidden"
+          }
+        ],
         "error": ""
       },
       {
@@ -2630,6 +2641,11 @@
         "fetch_errors": 11,
         "fallback_fetches": 0,
         "restricted_candidates": [
+          {
+            "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
+            "url": "https://mastodon.world/@iviira9/117790008620850725",
+            "reason": "hostname could not be resolved"
+          },
           {
             "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
             "url": "https://mastodon.world/@iviira9/117763384354568689",
@@ -2658,11 +2674,6 @@
           {
             "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
             "url": "https://mastodon.world/@iviira9/117683169010464784",
-            "reason": "hostname could not be resolved"
-          },
-          {
-            "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-            "url": "https://mastodon.world/@iviira9/117745015958313445",
             "reason": "hostname could not be resolved"
           },
           {
@@ -2754,8 +2765,8 @@
         "source": "全球攝影比賽即時情報",
         "status": "ok",
         "candidates": 10,
-        "accepted": 7,
-        "rejected": 3,
+        "accepted": 6,
+        "rejected": 4,
         "fetch_errors": 0,
         "fallback_fetches": 0,
         "restricted_candidates": [],
@@ -2779,7 +2790,7 @@
         "accepted": 0,
         "rejected": 1,
         "fetch_errors": 0,
-        "fallback_fetches": 0,
+        "fallback_fetches": 1,
         "restricted_candidates": [],
         "error": ""
       },
