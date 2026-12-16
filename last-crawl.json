@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-15T12:32:51+00:00",
+  "started_at": "2026-12-16T07:40:34+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -74,7 +74,7 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
@@ -92,9 +92,9 @@
     {
       "source": "C-LAB 臺灣當代文化實驗場",
       "status": "ok",
-      "candidates": 7,
+      "candidates": 8,
       "accepted": 0,
-      "rejected": 7,
+      "rejected": 8,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -106,15 +106,9 @@
       "candidates": 10,
       "accepted": 0,
       "rejected": 10,
-      "fetch_errors": 1,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "NBA Rookie Rankings - RealGM",
-          "url": "https://basketball.realgm.com/nba/rookie-rankings/2026",
-          "reason": "HTTP Error 403: Forbidden"
-        }
-      ],
+      "restricted_candidates": [],
       "error": ""
     },
     {
@@ -134,23 +128,17 @@
       "candidates": 35,
       "accepted": 4,
       "rejected": 31,
-      "fetch_errors": 1,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "The Lofton Hotel in downtown Minneapolis is launching an artist residency, a first for the city'",
-          "url": "https://bsky.app/profile/bizjournals.com/post/3n4hk6tcrgj2w",
-          "reason": "HTTP Error 403: Forbidden"
-        }
-      ],
+      "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "Mastodon｜每日 hashtag 搜尋",
       "status": "ok",
-      "candidates": 31,
+      "candidates": 32,
       "accepted": 0,
-      "rejected": 31,
+      "rejected": 32,
       "fetch_errors": 11,
       "fallback_fetches": 0,
       "restricted_candidates": [
@@ -278,8 +266,8 @@
       "source": "全球攝影比賽即時情報",
       "status": "ok",
       "candidates": 10,
-      "accepted": 6,
-      "rejected": 4,
+      "accepted": 3,
+      "rejected": 7,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -303,7 +291,7 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
@@ -504,6 +492,6 @@
       "error": ""
     }
   ],
-  "accepted": 12,
+  "accepted": 9,
   "errors": 3
 }
