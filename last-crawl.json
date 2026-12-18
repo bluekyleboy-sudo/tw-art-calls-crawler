@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-17T20:25:53+00:00",
+  "started_at": "2026-12-18T20:26:07+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -125,27 +125,21 @@
     {
       "source": "Bluesky｜每日關鍵字搜尋",
       "status": "ok",
-      "candidates": 35,
+      "candidates": 34,
       "accepted": 4,
-      "rejected": 31,
-      "fetch_errors": 1,
+      "rejected": 30,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "The Lofton Hotel in downtown Minneapolis is launching an artist residency, a first for the city'",
-          "url": "https://bsky.app/profile/bizjournals.com/post/3n4hk6tcrgj2w",
-          "reason": "HTTP Error 403: Forbidden"
-        }
-      ],
+      "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "Mastodon｜每日 hashtag 搜尋",
       "status": "ok",
-      "candidates": 32,
+      "candidates": 33,
       "accepted": 0,
-      "rejected": 32,
-      "fetch_errors": 12,
+      "rejected": 33,
+      "fetch_errors": 13,
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
@@ -154,13 +148,18 @@
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117796406701779380",
+          "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
+          "url": "https://mastodon.world/@iviira9/117763384354568689",
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
-          "url": "https://mastodon.world/@iviira9/117763384354568689",
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117807186835976980",
+          "reason": "hostname could not be resolved"
+        },
+        {
+          "title": "# OpenCall # OpenCallForArtists # ContemporaryArt # ArtFair # ArtistOpportunity # InternationalA",
+          "url": "https://mastodon.world/@iviira9/117806525888861988",
           "reason": "hostname could not be resolved"
         },
         {
@@ -179,13 +178,8 @@
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
-          "url": "https://mastodon.world/@iviira9/117683169010464784",
-          "reason": "hostname could not be resolved"
-        },
-        {
-          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-          "url": "https://mastodon.world/@iviira9/117671242251993201",
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117796406701779380",
           "reason": "hostname could not be resolved"
         }
       ],
