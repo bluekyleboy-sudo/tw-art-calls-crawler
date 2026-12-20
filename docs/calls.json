@@ -1,87 +1,6 @@
 {
   "opportunities": [
     {
-      "id": 165,
-      "title": "Red Art Prize 2027｜Red Gallery Open Call",
-      "url": "https://www.instagram.com/p/DdkdL3cHxIn/",
-      "application_url": "https://www.redgallery.com.au/open-call/p/-red-art-prize-2027",
-      "source": "Codex｜瀏覽器查證｜Red Gallery Instagram",
-      "category": "影像",
-      "region": "全球",
-      "notes": "Red Gallery 官方 Instagram @red.gallery 原始貼文（2026/09/21）公告 Red Art Prize 2027，歡迎各階段藝術家與多種當代藝術實踐；每件作品均展出三週，設 Red Salon Award、Solo Exhibition Award 與 Curated Group Exhibition Award。官方徵件頁 https://www.redgallery.com.au/red-art-prize-2027 確認 open entry（無選拔，投件即入展）、繪畫／版畫／繪圖／攝影／雕塑／混合媒材／拼貼／纖維／數位等均可，每件 AUD 60，最多 3 件；截止 2026/12/20，但名額額滿可能提前關閉。官方 FAQ／Google 索引明載國際藝術家可參加（all nationalities），正式 ENTER NOW 入口為 https://www.redgallery.com.au/open-call/p/-red-art-prize-2027；公告 URL 保留原始 Instagram 貼文。",
-      "opening_iso": "2026-09-21",
-      "deadline_iso": "2026-12-20",
-      "fingerprint": "redartprize2027redgalleryopencall:https://www.instagram.com/p/ddkdl3chxin",
-      "first_seen": "2026-12-04T23:05:29+00:00",
-      "last_seen": "2026-12-04T23:05:29+00:00",
-      "original_title": "Red Art Prize 2027｜Red Gallery Open Call",
-      "categories": [
-        "影像",
-        "當代藝術",
-        "競賽獎項"
-      ],
-      "opening_inferred": false,
-      "display_opening_iso": "2026-09-21",
-      "country": "全球",
-      "suggested_grants": [
-        {
-          "title": "國家文化藝術基金會｜常態補助",
-          "url": "https://www.ncafroc.org.tw/founding.aspx",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜國際文化交流補助",
-          "url": "https://law.moc.gov.tw/LawContent.aspx?id=FL047451",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜科技藝術創作發展補助",
-          "url": "https://law.moc.gov.tw/LawContent.aspx?id=GL001286",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        },
-        {
-          "title": "文化部｜扶植青年藝術發展補助",
-          "url": "https://grants.moc.gov.tw/",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村"
-          ]
-        },
-        {
-          "title": "臺灣美術基金會／藝術銀行",
-          "url": "https://www.tfaf.org.tw/",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        },
-        {
-          "title": "王源林文化藝術基金會",
-          "url": "https://wylf.org.tw/",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        }
-      ]
-    },
-    {
       "id": 152,
       "title": "WILD AT HEART' ART EXHIBITON & ART BOOK",
       "url": "https://bsky.app/profile/artcalls.bsky.social/post/3mz4hgceqw22k",
@@ -146,7 +65,7 @@
       "deadline_iso": "2026-12-27",
       "fingerprint": "全球攝影比賽即時情報:https://www.praxisphotocenter.org/calls-for-entry",
       "first_seen": "2026-12-19T19:38:27+00:00",
-      "last_seen": "2026-12-19T19:38:27+00:00",
+      "last_seen": "2026-12-20T19:52:27+00:00",
       "original_title": "全球攝影比賽即時情報",
       "categories": [
         "影像",
@@ -226,7 +145,7 @@
       "deadline_iso": "2026-12-28",
       "fingerprint": "bnw極簡攝影獎徵件:https://contest.beyondtime.com.tw/contest/4fd9f51d7c00e4b6",
       "first_seen": "2026-12-19T19:38:27+00:00",
-      "last_seen": "2026-12-19T19:38:27+00:00",
+      "last_seen": "2026-12-20T19:52:26+00:00",
       "original_title": "BNW 極簡攝影獎徵件",
       "categories": [
         "影像",
@@ -306,7 +225,7 @@
       "deadline_iso": "2026-12-30",
       "fingerprint": "secenteropen攝影公開徵件:https://contest.beyondtime.com.tw/contest/affdedbf1171ebf9",
       "first_seen": "2026-12-19T19:38:27+00:00",
-      "last_seen": "2026-12-19T19:38:27+00:00",
+      "last_seen": "2026-12-20T19:52:27+00:00",
       "original_title": "SE Center Open 攝影公開徵件",
       "categories": [
         "影像",
@@ -535,7 +454,7 @@
       "deadline_iso": "2026-12-31",
       "fingerprint": "作品公募締切12月31日arrivalgalleryロンドンショーケース:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n3widjb7x22t",
       "first_seen": "2026-12-05T22:38:56+00:00",
-      "last_seen": "2026-12-19T19:38:15+00:00",
+      "last_seen": "2026-12-20T19:52:20+00:00",
       "original_title": "【作品公募・締切12月31日】Arrival Gallery ロンドン・ショーケース",
       "categories": [
         "影像"
@@ -774,7 +693,7 @@
       "deadline_iso": "2027-01-12",
       "fingerprint": "第20屆索尼世界攝影大獎不限拍攝器材免費徵件中最高獎金25000美金:https://contest.beyondtime.com.tw/contest/23304e30bbfaf512",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-19T19:38:27+00:00",
+      "last_seen": "2026-12-20T19:52:26+00:00",
       "original_title": "第20屆索尼世界攝影大獎 不限拍攝器材免費徵件中～最高獎金25000美金",
       "categories": [
         "影像",
@@ -854,7 +773,7 @@
       "deadline_iso": "2027-01-18",
       "fingerprint": "callforartists:https://bsky.app/profile/artsallianceofstfd.bsky.social/post/3n4ga46hvus2i",
       "first_seen": "2026-12-12T08:06:11+00:00",
-      "last_seen": "2026-12-19T19:38:07+00:00",
+      "last_seen": "2026-12-20T19:52:15+00:00",
       "original_title": "CALL FOR ARTISTS",
       "categories": [
         "影像"
@@ -933,7 +852,7 @@
       "deadline_iso": "2027-01-20",
       "fingerprint": "116年全國美術展徵件:https://contest.beyondtime.com.tw/contest/fcb1b985b1969a6b",
       "first_seen": "2026-12-19T19:38:27+00:00",
-      "last_seen": "2026-12-19T19:38:27+00:00",
+      "last_seen": "2026-12-20T19:52:26+00:00",
       "original_title": "116 年全國美術展徵件",
       "categories": [
         "影像",
@@ -1013,7 +932,7 @@
       "deadline_iso": "2027-01-31",
       "fingerprint": "2027彩虹之境光影故事攝影徵件:https://contest.beyondtime.com.tw/contest/75fdf3f5264b5a3f",
       "first_seen": "2026-12-05T22:39:11+00:00",
-      "last_seen": "2026-12-19T19:38:27+00:00",
+      "last_seen": "2026-12-20T19:52:26+00:00",
       "original_title": "2027 〈彩虹之境．光影故事〉 攝影徵件",
       "categories": [
         "影像",
@@ -1173,7 +1092,7 @@
       "deadline_iso": "2027-02-25",
       "fingerprint": "作品公募arrivalgalleryブルックリンオープンコール:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n3m5tfffuk2c",
       "first_seen": "2026-12-02T13:41:27+00:00",
-      "last_seen": "2026-12-19T19:38:15+00:00",
+      "last_seen": "2026-12-20T19:52:22+00:00",
       "original_title": "【作品公募】Arrival Gallery ブルックリン・オープンコール",
       "categories": [
         "影像"
@@ -1252,7 +1171,7 @@
       "deadline_iso": "2027-03-18",
       "fingerprint": "作品公募arrivalgallery大阪ショーケース:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n4pec3ezmk2m",
       "first_seen": "2026-12-15T12:31:16+00:00",
-      "last_seen": "2026-12-19T19:38:14+00:00",
+      "last_seen": "2026-12-20T19:52:15+00:00",
       "original_title": "【作品公募】Arrival Gallery 大阪ショーケース",
       "categories": [
         "影像"
@@ -1435,7 +1354,7 @@
       "deadline_iso": "2027-04-30",
       "fingerprint": "萬家香第三十二屆童言童畫繪畫暨攝影作品徵選比賽:https://contest.beyondtime.com.tw/contest/f72aa9a7c03f6d0d",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-19T19:38:27+00:00",
+      "last_seen": "2026-12-20T19:52:26+00:00",
       "original_title": "萬家香第三十二屆童言童畫 繪畫暨攝影作品徵選比賽 剩 174 天 請見官網",
       "categories": [
         "影像",
@@ -1795,12 +1714,12 @@
       "source": "非池中藝術網",
       "category": "展覽徵件",
       "region": "臺灣",
-      "notes": "截止日期：2027-12-31 376 days left [](https://artemperor.tw/resources/994) ### [徵件補助](https://artemperor.tw/resources/994)## [米豆藝術空間：【2027 米豆藝術空間第二屆策展徵件】](https://artemperor.tw/resources/99",
+      "notes": "截止日期：2027-12-31 375 days left [](https://artemperor.tw/resources/994) ### [徵件補助](https://artemperor.tw/resources/994)## [米豆藝術空間：【2027 米豆藝術空間第二屆策展徵件】](https://artemperor.tw/resources/99",
       "opening_iso": "",
       "deadline_iso": "2027-12-31",
       "fingerprint": "非池中藝術網:https://artemperor.tw/resources",
       "first_seen": "2026-08-09T16:35:31+00:00",
-      "last_seen": "2026-12-19T19:38:16+00:00",
+      "last_seen": "2026-12-20T19:52:24+00:00",
       "original_title": "非池中藝術網 – 全台各類藝文補助徵件，最完整比賽徵選資訊",
       "categories": [
         "展覽徵件",
@@ -2493,12 +2412,12 @@
     }
   ],
   "stats": {
-    "total": 32,
-    "with_deadline": 26,
-    "last_updated": "2026-12-19T19:38:27+00:00"
+    "total": 31,
+    "with_deadline": 25,
+    "last_updated": "2026-12-20T19:52:27+00:00"
   },
   "crawl_report": {
-    "started_at": "2026-12-19T19:39:59+00:00",
+    "started_at": "2026-12-20T19:53:48+00:00",
     "sources": [
       {
         "source": "文化部藝術進駐網中文版",
@@ -2573,7 +2492,7 @@
         "accepted": 0,
         "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2635,10 +2554,10 @@
       {
         "source": "Mastodon｜每日 hashtag 搜尋",
         "status": "ok",
-        "candidates": 33,
+        "candidates": 34,
         "accepted": 0,
-        "rejected": 33,
-        "fetch_errors": 13,
+        "rejected": 34,
+        "fetch_errors": 14,
         "fallback_fetches": 0,
         "restricted_candidates": [
           {
@@ -2647,13 +2566,28 @@
             "reason": "hostname could not be resolved"
           },
           {
+            "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+            "url": "https://mastodon.world/@iviira9/117818065821276266",
+            "reason": "hostname could not be resolved"
+          },
+          {
             "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
             "url": "https://mastodon.world/@iviira9/117763384354568689",
             "reason": "hostname could not be resolved"
           },
           {
+            "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
+            "url": "https://mastodon.world/@iviira9/117711300971008317",
+            "reason": "hostname could not be resolved"
+          },
+          {
             "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
             "url": "https://mastodon.world/@iviira9/117807186835976980",
+            "reason": "hostname could not be resolved"
+          },
+          {
+            "title": "# sea # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # Open",
+            "url": "https://mastodon.world/@iviira9/117704256430890700",
             "reason": "hostname could not be resolved"
           },
           {
@@ -2663,22 +2597,7 @@
           },
           {
             "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-            "url": "https://mastodon.world/@iviira9/117711300971008317",
-            "reason": "hostname could not be resolved"
-          },
-          {
-            "title": "# sea # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # Open",
-            "url": "https://mastodon.world/@iviira9/117704256430890700",
-            "reason": "hostname could not be resolved"
-          },
-          {
-            "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
             "url": "https://mastodon.world/@iviira9/117688004031656743",
-            "reason": "hostname could not be resolved"
-          },
-          {
-            "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-            "url": "https://mastodon.world/@iviira9/117796406701779380",
             "reason": "hostname could not be resolved"
           }
         ],
@@ -2790,7 +2709,7 @@
         "accepted": 0,
         "rejected": 1,
         "fetch_errors": 0,
-        "fallback_fetches": 1,
+        "fallback_fetches": 0,
         "restricted_candidates": [],
         "error": ""
       },

@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-19T19:39:59+00:00",
+  "started_at": "2026-12-20T19:53:48+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -74,7 +74,7 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
@@ -136,10 +136,10 @@
     {
       "source": "Mastodon｜每日 hashtag 搜尋",
       "status": "ok",
-      "candidates": 33,
+      "candidates": 34,
       "accepted": 0,
-      "rejected": 33,
-      "fetch_errors": 13,
+      "rejected": 34,
+      "fetch_errors": 14,
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
@@ -148,13 +148,28 @@
           "reason": "hostname could not be resolved"
         },
         {
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117818065821276266",
+          "reason": "hostname could not be resolved"
+        },
+        {
           "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
           "url": "https://mastodon.world/@iviira9/117763384354568689",
           "reason": "hostname could not be resolved"
         },
         {
+          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
+          "url": "https://mastodon.world/@iviira9/117711300971008317",
+          "reason": "hostname could not be resolved"
+        },
+        {
           "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
           "url": "https://mastodon.world/@iviira9/117807186835976980",
+          "reason": "hostname could not be resolved"
+        },
+        {
+          "title": "# sea # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # Open",
+          "url": "https://mastodon.world/@iviira9/117704256430890700",
           "reason": "hostname could not be resolved"
         },
         {
@@ -164,22 +179,7 @@
         },
         {
           "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-          "url": "https://mastodon.world/@iviira9/117711300971008317",
-          "reason": "hostname could not be resolved"
-        },
-        {
-          "title": "# sea # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # Open",
-          "url": "https://mastodon.world/@iviira9/117704256430890700",
-          "reason": "hostname could not be resolved"
-        },
-        {
-          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
           "url": "https://mastodon.world/@iviira9/117688004031656743",
-          "reason": "hostname could not be resolved"
-        },
-        {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117796406701779380",
           "reason": "hostname could not be resolved"
         }
       ],
@@ -291,7 +291,7 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
