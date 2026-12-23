@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-22T21:20:47+00:00",
+  "started_at": "2026-12-23T21:10:56+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -74,7 +74,7 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
@@ -106,15 +106,9 @@
       "candidates": 10,
       "accepted": 0,
       "rejected": 10,
-      "fetch_errors": 1,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "ADT7312 - wcm-cce.cldnet.analog.com",
-          "url": "https://wcm-cce.cldnet.analog.com/en/products/adt7312.html",
-          "reason": "<urlopen error timed out>"
-        }
-      ],
+      "restricted_candidates": [],
       "error": ""
     },
     {
@@ -145,7 +139,7 @@
       "candidates": 34,
       "accepted": 1,
       "rejected": 33,
-      "fetch_errors": 14,
+      "fetch_errors": 13,
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
@@ -297,7 +291,7 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
