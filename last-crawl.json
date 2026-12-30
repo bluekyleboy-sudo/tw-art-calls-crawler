@@ -1,16 +1,16 @@
 {
-  "started_at": "2026-12-29T22:08:23+00:00",
+  "started_at": "2026-12-30T23:54:12+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
-      "status": "error",
+      "status": "ok",
       "candidates": 0,
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 403: Forbidden"
+      "error": ""
     },
     {
       "source": "獎金獵人：藝術與攝影徵件",
@@ -36,14 +36,14 @@
     },
     {
       "source": "Rimbun Dahan",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 7,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 7,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
-      "error": "HTTP Error 403: Forbidden"
+      "error": ""
     },
     {
       "source": "Kala Yatra 尼泊爾藝術駐村",
@@ -58,14 +58,14 @@
     },
     {
       "source": "鴻梅國際藝術村",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 10,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 10,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
-      "error": "HTTP Error 403: Forbidden"
+      "error": ""
     },
     {
       "source": "臺北藝術週",
@@ -74,7 +74,7 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -110,8 +110,8 @@
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
-          "title": "Best Record Players 2026 - Forbes Vetted",
-          "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-record-player/",
+          "title": "4 Types of Drugs You Should Avoid Taking With Benzonatate",
+          "url": "https://www.verywellhealth.com/what-drugs-should-not-be-taken-with-benzonatate-8771466",
           "reason": "HTTP Error 403: Forbidden"
         }
       ],
@@ -120,32 +120,27 @@
     {
       "source": "非池中藝術網",
       "status": "ok",
-      "candidates": 10,
-      "accepted": 0,
-      "rejected": 10,
+      "candidates": 1,
+      "accepted": 1,
+      "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 2,
       "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "Bluesky｜每日關鍵字搜尋",
       "status": "ok",
-      "candidates": 36,
+      "candidates": 37,
       "accepted": 4,
-      "rejected": 32,
-      "fetch_errors": 2,
+      "rejected": 33,
+      "fetch_errors": 1,
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
-          "title": "Celebrating 25 years of artistic creation and international cultural exchange, A.I.R. Vallauris",
-          "url": "https://bsky.app/profile/artaxis.bsky.social/post/3n4zmbfdh3725",
-          "reason": "HTTP Error 403: Forbidden"
-        },
-        {
-          "title": "The Lofton Hotel in downtown Minneapolis is launching an artist residency, a first for the city'",
-          "url": "https://bsky.app/profile/bizjournals.com/post/3n4hk6tcrgj2w",
-          "reason": "HTTP Error 403: Forbidden"
+          "title": "Call for Artists/Submissions",
+          "url": "https://bsky.app/profile/artherstory.bsky.social/post/3n5vti2etfs23",
+          "reason": "hostname could not be resolved"
         }
       ],
       "error": ""
@@ -156,27 +151,22 @@
       "candidates": 30,
       "accepted": 1,
       "rejected": 29,
-      "fetch_errors": 15,
+      "fetch_errors": 13,
       "fallback_fetches": 0,
       "restricted_candidates": [
+        {
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # SubmitYourArt # ContemporaryArt # ArtistOpportunity",
+          "url": "https://mastodon.world/@iviira9/117876222545732717",
+          "reason": "hostname could not be resolved"
+        },
         {
           "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
           "url": "https://mastodon.world/@iviira9/117868872920170425",
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "After living in California for 50 years, I have decided to build my next project in Spain: an ar",
-          "url": "https://mastodon.social/@stonechipper/117790944268756635",
-          "reason": "HTTP Error 403: Forbidden"
-        },
-        {
           "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
           "url": "https://mastodon.world/@iviira9/117841499884387274",
-          "reason": "hostname could not be resolved"
-        },
-        {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117863008199300681",
           "reason": "hostname could not be resolved"
         },
         {
@@ -192,6 +182,11 @@
         {
           "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
           "url": "https://mastodon.world/@iviira9/117790008620850725",
+          "reason": "hostname could not be resolved"
+        },
+        {
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117863008199300681",
           "reason": "hostname could not be resolved"
         },
         {
@@ -226,14 +221,14 @@
     },
     {
       "source": "TAKE a SHOT 攝影徵件",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 2,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 2,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 403: Forbidden"
+      "error": ""
     },
     {
       "source": "高雄國際機場攝影徵選",
@@ -248,14 +243,14 @@
     },
     {
       "source": "齊柏林飛閱台灣攝影獎",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 1,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 1,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
-      "error": "<urlopen error timed out>"
+      "error": ""
     },
     {
       "source": "桃園地景藝術節攝影比賽",
@@ -270,21 +265,21 @@
     },
     {
       "source": "台北攝影學會攝影徵件",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 4,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 4,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "<urlopen error timed out>"
+      "error": ""
     },
     {
       "source": "全球攝影比賽即時情報",
       "status": "ok",
       "candidates": 10,
-      "accepted": 8,
-      "rejected": 2,
+      "accepted": 7,
+      "rejected": 3,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -308,46 +303,20 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "臺南市美術館 TAM+ 展覽計畫",
-      "status": "error",
+      "status": "ok",
       "candidates": 6,
       "accepted": 0,
       "rejected": 6,
-      "fetch_errors": 5,
+      "fetch_errors": 0,
       "fallback_fetches": 0,
-      "restricted_candidates": [
-        {
-          "title": "TAM+展覽計畫 TAM+CALL FOR EXHIBITIONS",
-          "url": "https://www.tnam.museum/exhibition/exhibition/exhibition-application",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "租借服務 Application Service",
-          "url": "https://www.tnam.museum/exhibition/application-service/application-place/introduction",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "申請流程 Application Procedure",
-          "url": "https://www.tnam.museum/exhibition/application-service/application-place/procedure",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "商業攝影/入館攝影（付費申請） Commercial Photography",
-          "url": "https://www.tnam.museum/exhibition/application-service/commercial-photography",
-          "reason": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "title": "戶外非商業攝影（免費申請） Outdoor Non-Commercial Photography",
-          "url": "https://www.tnam.museum/exhibition/application-service/outdoor-non-commercial-photography",
-          "reason": "HTTP Error 500: Internal Server Error"
-        }
-      ],
-      "error": "most candidate detail fetches failed"
+      "restricted_candidates": [],
+      "error": ""
     },
     {
       "source": "臺北市立美術館公開徵件",
@@ -373,14 +342,14 @@
     },
     {
       "source": "臺中市立美術館公開徵件",
-      "status": "error",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 3,
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 3,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 404: Page Not Found"
+      "error": ""
     },
     {
       "source": "金車文藝中心展覽徵件",
@@ -395,14 +364,14 @@
     },
     {
       "source": "241藝術空間展覽徵件",
-      "status": "error",
+      "status": "ok",
       "candidates": 0,
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 403: Forbidden"
+      "error": ""
     },
     {
       "source": "洪建全基金會雨棚計畫",
@@ -516,14 +485,14 @@
     },
     {
       "source": "Seoul Museum of Art｜Open Calls",
-      "status": "error",
+      "status": "ok",
       "candidates": 0,
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": ""
     },
     {
       "source": "攝影專題人工查證庫",
@@ -536,5 +505,5 @@
     }
   ],
   "accepted": 14,
-  "errors": 13
+  "errors": 3
 }
