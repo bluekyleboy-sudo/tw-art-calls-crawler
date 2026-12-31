@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-30T23:54:12+00:00",
+  "started_at": "2026-12-31T21:47:15+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -74,16 +74,16 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
     {
       "source": "國立臺灣美術館國際駐村",
       "status": "ok",
-      "candidates": 5,
+      "candidates": 3,
       "accepted": 0,
-      "rejected": 5,
+      "rejected": 3,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -110,8 +110,8 @@
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
-          "title": "4 Types of Drugs You Should Avoid Taking With Benzonatate",
-          "url": "https://www.verywellhealth.com/what-drugs-should-not-be-taken-with-benzonatate-8771466",
+          "title": "Oregon | Geography, History, Capital, Map, Population, & Facts - Britannica",
+          "url": "https://www.britannica.com/place/Oregon-state",
           "reason": "HTTP Error 403: Forbidden"
         }
       ],
@@ -131,9 +131,9 @@
     {
       "source": "Bluesky｜每日關鍵字搜尋",
       "status": "ok",
-      "candidates": 37,
-      "accepted": 4,
-      "rejected": 33,
+      "candidates": 36,
+      "accepted": 2,
+      "rejected": 34,
       "fetch_errors": 1,
       "fallback_fetches": 0,
       "restricted_candidates": [
@@ -148,10 +148,10 @@
     {
       "source": "Mastodon｜每日 hashtag 搜尋",
       "status": "ok",
-      "candidates": 30,
+      "candidates": 29,
       "accepted": 1,
-      "rejected": 29,
-      "fetch_errors": 13,
+      "rejected": 28,
+      "fetch_errors": 12,
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
@@ -222,9 +222,9 @@
     {
       "source": "TAKE a SHOT 攝影徵件",
       "status": "ok",
-      "candidates": 2,
+      "candidates": 1,
       "accepted": 0,
-      "rejected": 2,
+      "rejected": 1,
       "fetch_errors": 0,
       "fallback_fetches": 1,
       "restricted_candidates": [],
@@ -266,9 +266,9 @@
     {
       "source": "台北攝影學會攝影徵件",
       "status": "ok",
-      "candidates": 4,
+      "candidates": 2,
       "accepted": 0,
-      "rejected": 4,
+      "rejected": 2,
       "fetch_errors": 0,
       "fallback_fetches": 1,
       "restricted_candidates": [],
@@ -278,8 +278,8 @@
       "source": "全球攝影比賽即時情報",
       "status": "ok",
       "candidates": 10,
-      "accepted": 7,
-      "rejected": 3,
+      "accepted": 5,
+      "rejected": 5,
       "fetch_errors": 0,
       "fallback_fetches": 0,
       "restricted_candidates": [],
@@ -303,7 +303,7 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 1,
+      "fallback_fetches": 0,
       "restricted_candidates": [],
       "error": ""
     },
@@ -504,6 +504,6 @@
       "error": ""
     }
   ],
-  "accepted": 14,
+  "accepted": 10,
   "errors": 3
 }
