@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-31T21:47:15+00:00",
+  "started_at": "2027-01-01T22:07:11+00:00",
   "sources": [
     {
       "source": "文化部藝術進駐網中文版",
@@ -48,11 +48,11 @@
     {
       "source": "Kala Yatra 尼泊爾藝術駐村",
       "status": "ok",
-      "candidates": 3,
+      "candidates": 1,
       "accepted": 0,
-      "rejected": 3,
+      "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -74,7 +74,7 @@
       "accepted": 0,
       "rejected": 0,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -110,8 +110,8 @@
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
-          "title": "Oregon | Geography, History, Capital, Map, Population, & Facts - Britannica",
-          "url": "https://www.britannica.com/place/Oregon-state",
+          "title": "TikTok: What It Is, How It Works, and Why It's Popular",
+          "url": "https://www.investopedia.com/what-is-tiktok-4588933",
           "reason": "HTTP Error 403: Forbidden"
         }
       ],
@@ -121,10 +121,10 @@
       "source": "非池中藝術網",
       "status": "ok",
       "candidates": 1,
-      "accepted": 1,
-      "rejected": 0,
+      "accepted": 0,
+      "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 2,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -155,13 +155,13 @@
       "fallback_fetches": 0,
       "restricted_candidates": [
         {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # SubmitYourArt # ContemporaryArt # ArtistOpportunity",
-          "url": "https://mastodon.world/@iviira9/117876222545732717",
+          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
+          "url": "https://mastodon.world/@iviira9/117868872920170425",
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-          "url": "https://mastodon.world/@iviira9/117868872920170425",
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # SubmitYourArt # ContemporaryArt # ArtistOpportunity",
+          "url": "https://mastodon.world/@iviira9/117876222545732717",
           "reason": "hostname could not be resolved"
         },
         {
@@ -185,13 +185,13 @@
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-          "url": "https://mastodon.world/@iviira9/117863008199300681",
+          "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
+          "url": "https://mastodon.world/@iviira9/117763384354568689",
           "reason": "hostname could not be resolved"
         },
         {
-          "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
-          "url": "https://mastodon.world/@iviira9/117763384354568689",
+          "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+          "url": "https://mastodon.world/@iviira9/117863008199300681",
           "reason": "hostname could not be resolved"
         }
       ],
@@ -222,9 +222,9 @@
     {
       "source": "TAKE a SHOT 攝影徵件",
       "status": "ok",
-      "candidates": 1,
+      "candidates": 2,
       "accepted": 0,
-      "rejected": 1,
+      "rejected": 2,
       "fetch_errors": 0,
       "fallback_fetches": 1,
       "restricted_candidates": [],
@@ -248,7 +248,7 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -303,7 +303,7 @@
       "accepted": 0,
       "rejected": 1,
       "fetch_errors": 0,
-      "fallback_fetches": 0,
+      "fallback_fetches": 1,
       "restricted_candidates": [],
       "error": ""
     },
@@ -498,12 +498,12 @@
       "source": "攝影專題人工查證庫",
       "status": "ok",
       "candidates": 11,
-      "accepted": 1,
-      "rejected": 10,
+      "accepted": 0,
+      "rejected": 11,
       "fetch_errors": 0,
       "error": ""
     }
   ],
-  "accepted": 10,
+  "accepted": 8,
   "errors": 3
 }

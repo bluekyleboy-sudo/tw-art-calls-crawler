@@ -1,87 +1,6 @@
 {
   "opportunities": [
     {
-      "id": 50,
-      "title": "COLLECTIVE EXHIBITION IN PRINCETON",
-      "url": "https://bsky.app/profile/artdeadline.bsky.social/post/3mrdkgiowsc26",
-      "application_url": "https://www.pointpleasantpublishing.net/princeton-arts-festival",
-      "source": "Bluesky｜Call for Artists from ArtDeadline.Com (@artdeadline.bsky.social)",
-      "category": "影像",
-      "region": "歐美",
-      "notes": "Official page states the Princeton, New Jersey, United States festival is open to artists internationally across media including performance and moving image. A USD 24 application requirement applies; selected artists retain all artwork sales. Festival date is 2027-02-20.",
-      "opening_iso": "",
-      "deadline_iso": "2027-01-01",
-      "fingerprint": "collectiveexhibitioninprinceton:https://bsky.app/profile/artdeadline.bsky.social/post/3mrdkgiowsc26",
-      "first_seen": "2026-08-09T16:35:28+00:00",
-      "last_seen": "2026-08-22T16:30:14+00:00",
-      "original_title": "COLLECTIVE EXHIBITION IN PRINCETON International Deadline: January 1, 2027 – Call for Artists. P",
-      "categories": [
-        "影像",
-        "展覽徵件",
-        "競賽獎項"
-      ],
-      "opening_inferred": true,
-      "display_opening_iso": "",
-      "country": "美國",
-      "suggested_grants": [
-        {
-          "title": "國家文化藝術基金會｜常態補助",
-          "url": "https://www.ncafroc.org.tw/founding.aspx",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜國際文化交流補助",
-          "url": "https://law.moc.gov.tw/LawContent.aspx?id=FL047451",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國外駐村"
-          ]
-        },
-        {
-          "title": "文化部｜科技藝術創作發展補助",
-          "url": "https://law.moc.gov.tw/LawContent.aspx?id=GL001286",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        },
-        {
-          "title": "文化部｜扶植青年藝術發展補助",
-          "url": "https://grants.moc.gov.tw/",
-          "categories": [
-            "影像",
-            "當代藝術",
-            "展覽徵件",
-            "國內駐村"
-          ]
-        },
-        {
-          "title": "臺灣美術基金會／藝術銀行",
-          "url": "https://www.tfaf.org.tw/",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        },
-        {
-          "title": "王源林文化藝術基金會",
-          "url": "https://wylf.org.tw/",
-          "categories": [
-            "影像",
-            "當代藝術"
-          ]
-        }
-      ]
-    },
-    {
       "id": 155,
       "title": "OPEN CALL: SEASONAL DISORDERS Camembert Électrique invites artists worldwide to contribute to a",
       "url": "https://mastodon.social/@camembertelectrique/117639488365783291",
@@ -173,7 +92,7 @@
       "deadline_iso": "2027-01-12",
       "fingerprint": "第20屆索尼世界攝影大獎不限拍攝器材免費徵件中最高獎金25000美金:https://contest.beyondtime.com.tw/contest/23304e30bbfaf512",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-31T21:45:56+00:00",
+      "last_seen": "2027-01-01T22:03:35+00:00",
       "original_title": "第20屆索尼世界攝影大獎 不限拍攝器材免費徵件中～最高獎金25000美金",
       "categories": [
         "影像",
@@ -253,7 +172,7 @@
       "deadline_iso": "2027-01-18",
       "fingerprint": "callforartists:https://bsky.app/profile/artsallianceofstfd.bsky.social/post/3n4ga46hvus2i",
       "first_seen": "2026-12-12T08:06:11+00:00",
-      "last_seen": "2026-12-31T21:45:51+00:00",
+      "last_seen": "2027-01-01T22:01:36+00:00",
       "original_title": "CALL FOR ARTISTS",
       "categories": [
         "影像"
@@ -332,7 +251,7 @@
       "deadline_iso": "2027-01-20",
       "fingerprint": "116年全國美術展徵件:https://contest.beyondtime.com.tw/contest/fcb1b985b1969a6b",
       "first_seen": "2026-12-19T19:38:27+00:00",
-      "last_seen": "2026-12-31T21:45:56+00:00",
+      "last_seen": "2027-01-01T22:03:35+00:00",
       "original_title": "116 年全國美術展徵件",
       "categories": [
         "影像",
@@ -412,7 +331,7 @@
       "deadline_iso": "2027-01-24",
       "fingerprint": "全球攝影比賽即時情報:https://www.praxisphotocenter.org/calls-for-entry",
       "first_seen": "2026-12-19T19:38:27+00:00",
-      "last_seen": "2026-12-31T21:45:56+00:00",
+      "last_seen": "2027-01-01T22:03:35+00:00",
       "original_title": "全球攝影比賽即時情報",
       "categories": [
         "影像",
@@ -492,7 +411,7 @@
       "deadline_iso": "2027-01-28",
       "fingerprint": "ausschreibungfürkünstlerinnenundkünstlervom12bis14februar2027zeigtarrivalgallery:https://nrw.social/@arrivalgallery/117831613885527626",
       "first_seen": "2026-12-22T21:18:19+00:00",
-      "last_seen": "2026-12-31T21:45:51+00:00",
+      "last_seen": "2027-01-01T22:03:29+00:00",
       "original_title": "Ausschreibung für Künstlerinnen und Künstler: Vom 12. bis 14. Februar 2027 zeigt Arrival Gallery",
       "categories": [
         "影像"
@@ -571,7 +490,7 @@
       "deadline_iso": "2027-01-31",
       "fingerprint": "2027彩虹之境光影故事攝影徵件:https://contest.beyondtime.com.tw/contest/75fdf3f5264b5a3f",
       "first_seen": "2026-12-05T22:39:11+00:00",
-      "last_seen": "2026-12-31T21:45:56+00:00",
+      "last_seen": "2027-01-01T22:03:35+00:00",
       "original_title": "2027 〈彩虹之境．光影故事〉 攝影徵件",
       "categories": [
         "影像",
@@ -810,7 +729,7 @@
       "deadline_iso": "2027-03-18",
       "fingerprint": "作品公募arrivalgallery大阪ショーケース:https://bsky.app/profile/arrivalgallery-jp.bsky.social/post/3n4pec3ezmk2m",
       "first_seen": "2026-12-15T12:31:16+00:00",
-      "last_seen": "2026-12-31T21:45:46+00:00",
+      "last_seen": "2027-01-01T22:01:36+00:00",
       "original_title": "【作品公募】Arrival Gallery 大阪ショーケース",
       "categories": [
         "影像"
@@ -993,7 +912,7 @@
       "deadline_iso": "2027-04-30",
       "fingerprint": "萬家香第三十二屆童言童畫繪畫暨攝影作品徵選比賽:https://contest.beyondtime.com.tw/contest/f72aa9a7c03f6d0d",
       "first_seen": "2026-11-14T20:31:29+00:00",
-      "last_seen": "2026-12-31T21:45:56+00:00",
+      "last_seen": "2027-01-01T22:03:35+00:00",
       "original_title": "萬家香第三十二屆童言童畫 繪畫暨攝影作品徵選比賽 剩 174 天 請見官網",
       "categories": [
         "影像",
@@ -2051,12 +1970,12 @@
     }
   ],
   "stats": {
-    "total": 25,
-    "with_deadline": 19,
-    "last_updated": "2026-12-31T21:45:57+00:00"
+    "total": 24,
+    "with_deadline": 18,
+    "last_updated": "2027-01-01T22:03:35+00:00"
   },
   "crawl_report": {
-    "started_at": "2026-12-31T21:47:15+00:00",
+    "started_at": "2027-01-01T22:07:11+00:00",
     "sources": [
       {
         "source": "文化部藝術進駐網中文版",
@@ -2105,11 +2024,11 @@
       {
         "source": "Kala Yatra 尼泊爾藝術駐村",
         "status": "ok",
-        "candidates": 3,
+        "candidates": 1,
         "accepted": 0,
-        "rejected": 3,
+        "rejected": 1,
         "fetch_errors": 0,
-        "fallback_fetches": 0,
+        "fallback_fetches": 1,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2131,7 +2050,7 @@
         "accepted": 0,
         "rejected": 0,
         "fetch_errors": 0,
-        "fallback_fetches": 0,
+        "fallback_fetches": 1,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2167,8 +2086,8 @@
         "fallback_fetches": 0,
         "restricted_candidates": [
           {
-            "title": "Oregon | Geography, History, Capital, Map, Population, & Facts - Britannica",
-            "url": "https://www.britannica.com/place/Oregon-state",
+            "title": "TikTok: What It Is, How It Works, and Why It's Popular",
+            "url": "https://www.investopedia.com/what-is-tiktok-4588933",
             "reason": "HTTP Error 403: Forbidden"
           }
         ],
@@ -2178,10 +2097,10 @@
         "source": "非池中藝術網",
         "status": "ok",
         "candidates": 1,
-        "accepted": 1,
-        "rejected": 0,
+        "accepted": 0,
+        "rejected": 1,
         "fetch_errors": 0,
-        "fallback_fetches": 2,
+        "fallback_fetches": 1,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2212,13 +2131,13 @@
         "fallback_fetches": 0,
         "restricted_candidates": [
           {
-            "title": "# CuratoryMag # OpenCall # ArtOpportunity # SubmitYourArt # ContemporaryArt # ArtistOpportunity",
-            "url": "https://mastodon.world/@iviira9/117876222545732717",
+            "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
+            "url": "https://mastodon.world/@iviira9/117868872920170425",
             "reason": "hostname could not be resolved"
           },
           {
-            "title": "# ZariGallery # CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunit",
-            "url": "https://mastodon.world/@iviira9/117868872920170425",
+            "title": "# CuratoryMag # OpenCall # ArtOpportunity # SubmitYourArt # ContemporaryArt # ArtistOpportunity",
+            "url": "https://mastodon.world/@iviira9/117876222545732717",
             "reason": "hostname could not be resolved"
           },
           {
@@ -2242,13 +2161,13 @@
             "reason": "hostname could not be resolved"
           },
           {
-            "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
-            "url": "https://mastodon.world/@iviira9/117863008199300681",
+            "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
+            "url": "https://mastodon.world/@iviira9/117763384354568689",
             "reason": "hostname could not be resolved"
           },
           {
-            "title": "# CallForArtists # ContemporaryArt # LondonArt # ArtExhibition # ArtistsOpportunity # OpenCall #",
-            "url": "https://mastodon.world/@iviira9/117763384354568689",
+            "title": "# CuratoryMag # OpenCall # ArtOpportunity # Submit Your Art # Contemporary Art # ArtistOpportuni",
+            "url": "https://mastodon.world/@iviira9/117863008199300681",
             "reason": "hostname could not be resolved"
           }
         ],
@@ -2279,9 +2198,9 @@
       {
         "source": "TAKE a SHOT 攝影徵件",
         "status": "ok",
-        "candidates": 1,
+        "candidates": 2,
         "accepted": 0,
-        "rejected": 1,
+        "rejected": 2,
         "fetch_errors": 0,
         "fallback_fetches": 1,
         "restricted_candidates": [],
@@ -2305,7 +2224,7 @@
         "accepted": 0,
         "rejected": 1,
         "fetch_errors": 0,
-        "fallback_fetches": 0,
+        "fallback_fetches": 1,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2360,7 +2279,7 @@
         "accepted": 0,
         "rejected": 1,
         "fetch_errors": 0,
-        "fallback_fetches": 0,
+        "fallback_fetches": 1,
         "restricted_candidates": [],
         "error": ""
       },
@@ -2555,13 +2474,13 @@
         "source": "攝影專題人工查證庫",
         "status": "ok",
         "candidates": 11,
-        "accepted": 1,
-        "rejected": 10,
+        "accepted": 0,
+        "rejected": 11,
         "fetch_errors": 0,
         "error": ""
       }
     ],
-    "accepted": 10,
+    "accepted": 8,
     "errors": 3
   }
 }
